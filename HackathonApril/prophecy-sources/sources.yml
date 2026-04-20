@@ -1,0 +1,114 @@
+---
+version: 2
+sources:
+- name: "default_mv_kaarthikraja_prophecy_io_main"
+  database: "default_mv_kaarthikraja_prophecy_io"
+  schema: "main"
+  tables:
+  - name: "text_style_control"
+    columns:
+    - name: "model_name"
+      dataType:
+        type: "String"
+    - name: "organization"
+      dataType:
+        type: "String"
+    - name: "license"
+      dataType:
+        type: "String"
+    - name: "rating"
+      dataType:
+        type: "Double"
+    - name: "rating_lower"
+      dataType:
+        type: "Double"
+    - name: "rating_upper"
+      dataType:
+        type: "Double"
+    - name: "variance"
+      dataType:
+        type: "Double"
+    - name: "vote_count"
+      dataType:
+        type: "Double"
+    - name: "rank"
+      dataType:
+        type: "BigInt"
+    - name: "category"
+      dataType:
+        type: "String"
+    - name: "leaderboard_publish_date"
+      dataType:
+        type: "Date"
+    type: "table"
+- name: "default_mv_kaarthikraja_prophecy_io_schema"
+  database: "default_mv_kaarthikraja_prophecy_io"
+  schema: "schema"
+  tables:
+  - name: "text_sorted"
+    config:
+      tags:
+      - "pipeline:Hack"
+    columns:
+    - name: "timeline_date"
+      dataType:
+        type: "Date"
+    - name: "category"
+      dataType:
+        type: "String"
+    - name: "open_top_rating"
+      dataType:
+        type: "Double"
+    - name: "proprietary_top_rating"
+      dataType:
+        type: "Double"
+    - name: "open_top_model"
+      dataType:
+        type: "String"
+    - name: "proprietary_top_model"
+      dataType:
+        type: "String"
+    type: "table"
+- name: "default_mv_kaarthikraja_prophecy_io_main"
+  database: "default_mv_kaarthikraja_prophecy_io"
+  schema: "main"
+  tables:
+  - name: "text"
+    config:
+      tags:
+      - "pipeline:Hack"
+    columns:
+    - name: "model_name"
+      dataType:
+        type: "String"
+    - name: "organization"
+      dataType:
+        type: "String"
+    - name: "license"
+      dataType:
+        type: "String"
+    - name: "rating"
+      dataType:
+        type: "Double"
+    - name: "rating_lower"
+      dataType:
+        type: "Double"
+    - name: "rating_upper"
+      dataType:
+        type: "Double"
+    - name: "variance"
+      dataType:
+        type: "Double"
+    - name: "vote_count"
+      dataType:
+        type: "Double"
+    - name: "rank"
+      dataType:
+        type: "Double"
+    - name: "category"
+      dataType:
+        type: "String"
+    - name: "leaderboard_publish_date"
+      dataType:
+        type: "Date"
+    type: "table"

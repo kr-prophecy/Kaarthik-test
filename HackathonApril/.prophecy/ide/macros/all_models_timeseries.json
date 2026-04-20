@@ -1,0 +1,49 @@
+{
+  "all_models_timeseries" : {
+    "name" : "all_models_timeseries",
+    "macroType" : "query",
+    "definition" : "SELECT\n  timeline_date,\n  model_name,\n  organization,\n  license,\n  category,\n  model_rating AS rating,\n  CASE WHEN license = 'Proprietary' THEN TRUE ELSE FALSE END AS is_proprietary\nFROM (\n  SELECT\n    d.timeline_date,\n    m.model_name,\n    m.organization,\n    m.license,\n    m.category,\n    m.introduction_date,\n    m.model_rating\n  FROM (\n    SELECT DISTINCT leaderboard_publish_date AS timeline_date\n    FROM {{ source_relation }}\n  ) d\n  CROSS JOIN (\n    SELECT\n      model_name,\n      organization,\n      license,\n      category,\n      MIN(leaderboard_publish_date) AS introduction_date,\n      MAX(rating) AS model_rating\n    FROM {{ source_relation }}\n    GROUP BY model_name, organization, license, category\n  ) m\n  WHERE m.introduction_date <= d.timeline_date\n) models_available",
+    "parameters" : {
+      "type" : "record",
+      "fields" : [ {
+        "name" : "source_relation",
+        "kind" : {
+          "type" : "value"
+        },
+        "optional" : false,
+        "isWorkflowNodeConfiguration" : false,
+        "isReferenced" : false
+      } ]
+    },
+    "staleState" : "none",
+    "propertiesFile" : {
+      "name" : "macros",
+      "content" : "---\nversion: 2\nmacros:\n- name: \"top_model_timeseries\"\n  arguments:\n  - name: \"source_relation\"\n    type: \"value\"\n    description: \"{\\\"ProphecyType\\\": \\\"value\\\"}\"\n  macroType: \"query\"\n- name: \"all_models_timeseries\"\n  arguments:\n  - name: \"source_relation\"\n    type: \"value\"\n    description: \"{\\\"ProphecyType\\\": \\\"value\\\"}\"\n  macroType: \"query\"\n",
+      "path" : "HackathonApril/macros/macros.yml",
+      "projectConfiguration" : null,
+      "folderConfiguration" : {
+        "version" : 2,
+        "macros" : [ {
+          "name" : "top_model_timeseries",
+          "arguments" : [ {
+            "name" : "source_relation",
+            "type" : "value",
+            "description" : "{\"ProphecyType\": \"value\"}"
+          } ],
+          "macroType" : "query"
+        }, {
+          "name" : "all_models_timeseries",
+          "arguments" : [ {
+            "name" : "source_relation",
+            "type" : "value",
+            "description" : "{\"ProphecyType\": \"value\"}"
+          } ],
+          "macroType" : "query"
+        } ]
+      },
+      "packagesYml" : null,
+      "editable" : true
+    },
+    "version" : 0
+  }
+}

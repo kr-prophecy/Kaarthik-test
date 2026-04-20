@@ -1,0 +1,727 @@
+{
+  "id" : "Hack__text_lag_analysis_order_002",
+  "metainfo" : {
+    "label" : "Hack__text_lag_analysis_order_002",
+    "autoLayout" : true,
+    "staleState" : "none",
+    "sourceSuggestions" : {
+      "sources" : [ ]
+    },
+    "graphConfig" : {
+      "entityConfig" : {
+        "materialized" : "ephemeral",
+        "database" : "\"default_mv_kaarthikraja_prophecy_io\"",
+        "schema" : "\"schema\"",
+        "type" : "ModelConfig"
+      }
+    },
+    "version" : 3
+  },
+  "processes" : {
+    "tla_open_daily_f##BJJKNZ4m" : {
+      "id" : "tla_open_daily_f##BJJKNZ4m",
+      "component" : "Filter",
+      "metadata" : {
+        "label" : "tla_open_daily_filter_001",
+        "x" : 2160,
+        "y" : 3000,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ ],
+        "condition" : {
+          "expression" : "open_top_rating IS NOT NULL"
+        }
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "Qg7sjnBW",
+          "slug" : "tla_open_daily_from_000"
+        } ],
+        "outputs" : [ {
+          "id" : "ZQEHGtYu",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "webdev_sorted_caB0pRkq" : {
+      "id" : "webdev_sorted_caB0pRkq",
+      "component" : "SQLStatement",
+      "metadata" : {
+        "label" : "webdev_sorted"
+      },
+      "properties" : {
+        "fileTabs" : [ {
+          "path" : "output_port_2",
+          "id" : "output_port_2",
+          "language" : "sql",
+          "content" : "\nSELECT *\n\nFROM {{ ref('Hack__webdev_sorted') }}\n\n"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "input_port_2",
+          "slug" : "input_port_2"
+        } ],
+        "outputs" : [ {
+          "id" : "output_port_2",
+          "slug" : "output_port_2"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "tla_lag_calc_fro##qBZ4DvKK" : {
+      "id" : "tla_lag_calc_fro##qBZ4DvKK",
+      "component" : "Reformat",
+      "metadata" : {
+        "label" : "tla_lag_calc_from_000",
+        "x" : 2440,
+        "y" : 3200,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ ],
+        "expressions" : [ {
+          "expression" : {
+            "expression" : "p.prop_rating"
+          },
+          "_row_id" : "989955739"
+        }, {
+          "expression" : {
+            "expression" : "p.timeline_date"
+          },
+          "_row_id" : "2005522130"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "pmnluu2a",
+          "slug" : "p"
+        } ],
+        "outputs" : [ {
+          "id" : "mZO7UIBM",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "tla_open_daily_p##kg8LItvG" : {
+      "id" : "tla_open_daily_p##kg8LItvG",
+      "component" : "Reformat",
+      "metadata" : {
+        "label" : "tla_open_daily_projection_002",
+        "x" : 2360,
+        "y" : 3000,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ ],
+        "expressions" : [ {
+          "expression" : {
+            "expression" : "timeline_date"
+          },
+          "_row_id" : "413701025"
+        }, {
+          "expression" : {
+            "expression" : "open_model"
+          },
+          "_row_id" : "1819843295"
+        }, {
+          "expression" : {
+            "expression" : "open_rating"
+          },
+          "_row_id" : "263050630"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "bxJyk3wa",
+          "slug" : "tla_open_daily_filter_001"
+        } ],
+        "outputs" : [ {
+          "id" : "wDM7JA1p",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "tla_lag_calc_fro##h803ciTl" : {
+      "id" : "tla_lag_calc_fro##h803ciTl",
+      "component" : "Join",
+      "metadata" : {
+        "label" : "tla_lag_calc_from_002",
+        "x" : 2840,
+        "y" : 3100,
+        "phase" : 0
+      },
+      "properties" : {
+        "conditions" : [ {
+          "alias" : "sq_000",
+          "expression" : {
+            "expression" : "sq_000.p_prop_rating_sqe_000 >= o.open_rating"
+          },
+          "joinType" : "LEFT"
+        } ],
+        "allowSelection" : false,
+        "expressions" : [ {
+          "expression" : {
+            "expression" : "o.timeline_date"
+          },
+          "_row_id" : "1643145217"
+        }, {
+          "expression" : {
+            "expression" : "o.open_model"
+          },
+          "_row_id" : "204487858"
+        }, {
+          "expression" : {
+            "expression" : "o.open_rating"
+          },
+          "_row_id" : "850833293"
+        }, {
+          "expression" : {
+            "expression" : "sq_000.min_p_timeline_date_sqe_001"
+          },
+          "alias" : "prop_achieved_date",
+          "_row_id" : "1396872490"
+        } ],
+        "activeTab" : "conditions",
+        "columnsSelector" : [ ],
+        "headAlias" : "o"
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "sGXxSlVf",
+          "slug" : "o"
+        }, {
+          "id" : "nbH06JX4",
+          "slug" : "sq_000"
+        } ],
+        "outputs" : [ {
+          "id" : "lxBTQuya",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "tla_prop_daily_p##rd3OfD7s" : {
+      "id" : "tla_prop_daily_p##rd3OfD7s",
+      "component" : "Reformat",
+      "metadata" : {
+        "label" : "tla_prop_daily_projection_002",
+        "x" : 2240,
+        "y" : 3200,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ ],
+        "expressions" : [ {
+          "expression" : {
+            "expression" : "timeline_date"
+          },
+          "_row_id" : "554347812"
+        }, {
+          "expression" : {
+            "expression" : "prop_model"
+          },
+          "_row_id" : "1050908249"
+        }, {
+          "expression" : {
+            "expression" : "prop_rating"
+          },
+          "_row_id" : "589250305"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "FHpSGRHS",
+          "slug" : "tla_prop_daily_filter_001"
+        } ],
+        "outputs" : [ {
+          "id" : "DWrj2xnI",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "text_lag_analysi##HArv8KmB" : {
+      "id" : "text_lag_analysi##HArv8KmB",
+      "component" : "Reformat",
+      "metadata" : {
+        "label" : "text_lag_analysis_from_000",
+        "x" : 3040,
+        "y" : 3100,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ ],
+        "expressions" : [ {
+          "expression" : {
+            "expression" : "timeline_date"
+          },
+          "_row_id" : "1395791343"
+        }, {
+          "expression" : {
+            "expression" : "open_model"
+          },
+          "_row_id" : "1966040172"
+        }, {
+          "expression" : {
+            "expression" : "open_rating"
+          },
+          "_row_id" : "1555113383"
+        }, {
+          "expression" : {
+            "expression" : "prop_achieved_date"
+          },
+          "_row_id" : "1539437039"
+        }, {
+          "expression" : {
+            "expression" : "CASE\n  WHEN prop_achieved_date IS NULL\n    THEN NULL\n  WHEN prop_achieved_date > timeline_date\n    THEN 0\n  ELSE CAST(timeline_date - prop_achieved_date AS INTEGER)\nEND"
+          },
+          "alias" : "days_behind",
+          "_row_id" : "848278245"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "u9O0JlfU",
+          "slug" : "tla_lag_calc"
+        } ],
+        "outputs" : [ {
+          "id" : "hy5eMzYl",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "tla_open_daily_f##nR7ytebR" : {
+      "id" : "tla_open_daily_f##nR7ytebR",
+      "component" : "Reformat",
+      "metadata" : {
+        "label" : "tla_open_daily_from_000",
+        "x" : 1960,
+        "y" : 3000,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ ],
+        "expressions" : [ {
+          "expression" : {
+            "expression" : "timeline_date"
+          },
+          "_row_id" : "748899612"
+        }, {
+          "expression" : {
+            "expression" : "open_top_model"
+          },
+          "alias" : "open_model",
+          "_row_id" : "380111287"
+        }, {
+          "expression" : {
+            "expression" : "open_top_rating"
+          },
+          "alias" : "open_rating",
+          "_row_id" : "1296239570"
+        }, {
+          "expression" : {
+            "expression" : "open_top_rating"
+          },
+          "_row_id" : "690157006"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "dWvng6Go",
+          "slug" : "text_sorted_source"
+        } ],
+        "outputs" : [ {
+          "id" : "fdgvO4uT",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "tla_lag_calc_gro##ihH5n435" : {
+      "id" : "tla_lag_calc_gro##ihH5n435",
+      "component" : "Aggregate",
+      "metadata" : {
+        "label" : "tla_lag_calc_groupBy_001",
+        "x" : 2640,
+        "y" : 3200,
+        "phase" : 0
+      },
+      "properties" : {
+        "aggregate" : [ {
+          "expression" : {
+            "expression" : "prop_rating"
+          },
+          "alias" : "p_prop_rating_sqe_000",
+          "_row_id" : "1114879756"
+        }, {
+          "expression" : {
+            "expression" : "MIN(timeline_date)"
+          },
+          "alias" : "min_p_timeline_date_sqe_001",
+          "_row_id" : "487562258"
+        } ],
+        "allowSelection" : true,
+        "condition" : {
+          "expression" : ""
+        },
+        "activeTab" : "aggregate",
+        "columnsSelector" : [ ],
+        "groupBy" : [ {
+          "expression" : {
+            "expression" : "prop_rating"
+          },
+          "_row_id" : "793521306"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "cxeCioHB",
+          "slug" : "tla_lag_calc_from_000"
+        } ],
+        "outputs" : [ {
+          "id" : "iY4CnMg2",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "text_lag_analysi##GGOfgtv5" : {
+      "id" : "text_lag_analysi##GGOfgtv5",
+      "component" : "Reformat",
+      "metadata" : {
+        "label" : "text_lag_analysis_projection_001",
+        "x" : 3240,
+        "y" : 3100,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ ],
+        "expressions" : [ {
+          "expression" : {
+            "expression" : "timeline_date"
+          },
+          "_row_id" : "1375729352"
+        }, {
+          "expression" : {
+            "expression" : "open_model"
+          },
+          "_row_id" : "2087806667"
+        }, {
+          "expression" : {
+            "expression" : "open_rating"
+          },
+          "_row_id" : "317491654"
+        }, {
+          "expression" : {
+            "expression" : "prop_achieved_date"
+          },
+          "_row_id" : "1817022860"
+        }, {
+          "expression" : {
+            "expression" : "days_behind"
+          },
+          "_row_id" : "487030403"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "XzitKX4G",
+          "slug" : "text_lag_analysis_from_000"
+        } ],
+        "outputs" : [ {
+          "id" : "Pmgw2pWB",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "tla_prop_daily_f##Jb0jFW0Z" : {
+      "id" : "tla_prop_daily_f##Jb0jFW0Z",
+      "component" : "Filter",
+      "metadata" : {
+        "label" : "tla_prop_daily_filter_001",
+        "x" : 2040,
+        "y" : 3200,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ ],
+        "condition" : {
+          "expression" : "proprietary_top_rating IS NOT NULL"
+        }
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "QecWg21X",
+          "slug" : "tla_prop_daily_from_000"
+        } ],
+        "outputs" : [ {
+          "id" : "qHhA2tDu",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "text_lag_analysis_order_002_TiMCxURL" : {
+      "id" : "text_lag_analysis_order_002_TiMCxURL",
+      "component" : "TargetModel",
+      "metadata" : {
+        "label" : "text_lag_analysis_order_002"
+      },
+      "properties" : {
+        "customQueryDisabled" : true,
+        "customQuery" : false,
+        "incrementalEditorDisabled" : true,
+        "query" : "\nSELECT *\n\nFROM text_lag_analysis_order_002\n\n",
+        "isModel" : true,
+        "incrementalKey" : false,
+        "incremental" : {
+          "expression" : "true"
+        }
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "input_port_3",
+          "slug" : "input_port_3"
+        } ],
+        "outputs" : [ {
+          "id" : "output_port_3",
+          "slug" : "output_port_3"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "tla_prop_daily_f##jwyzsTXu" : {
+      "id" : "tla_prop_daily_f##jwyzsTXu",
+      "component" : "Reformat",
+      "metadata" : {
+        "label" : "tla_prop_daily_from_000",
+        "x" : 1840,
+        "y" : 3200,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ ],
+        "expressions" : [ {
+          "expression" : {
+            "expression" : "timeline_date"
+          },
+          "_row_id" : "2120449236"
+        }, {
+          "expression" : {
+            "expression" : "proprietary_top_model"
+          },
+          "alias" : "prop_model",
+          "_row_id" : "905825417"
+        }, {
+          "expression" : {
+            "expression" : "proprietary_top_rating"
+          },
+          "alias" : "prop_rating",
+          "_row_id" : "925852905"
+        }, {
+          "expression" : {
+            "expression" : "proprietary_top_rating"
+          },
+          "_row_id" : "1266097750"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "yBCDzxwa",
+          "slug" : "text_sorted_source"
+        } ],
+        "outputs" : [ {
+          "id" : "R66Sv9LP",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "text_lag_analysi##eOEpFh35" : {
+      "id" : "text_lag_analysi##eOEpFh35",
+      "component" : "OrderBy",
+      "metadata" : {
+        "label" : "text_lag_analysis_order_002",
+        "x" : 3440,
+        "y" : 3100,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ ],
+        "orders" : [ {
+          "expression" : {
+            "expression" : "timeline_date"
+          },
+          "sortType" : "asc"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "PkYr5QPU",
+          "slug" : "text_lag_analysis_projection_001"
+        } ],
+        "outputs" : [ {
+          "id" : "TiMCxURL",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "text_sorted_sour##KsdH82g2" : {
+      "id" : "text_sorted_sour##KsdH82g2",
+      "component" : "Filter",
+      "metadata" : {
+        "label" : "text_sorted_source_filter_000",
+        "x" : 1660,
+        "y" : 2920,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ "sziHDo1n##category" ],
+        "condition" : {
+          "expression" : "category = 'overall'"
+        }
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "sziHDo1n",
+          "slug" : "text_sorted_source_source_table_000"
+        } ],
+        "outputs" : [ {
+          "id" : "whmESwm8",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    }
+  },
+  "connections" : [ {
+    "id" : "conn_text_lag_analysi##eOEpFh35_TiMCxURL_text_lag_analysis_order_002_TiMCxURL",
+    "source" : "text_lag_analysi##eOEpFh35",
+    "sourcePort" : "TiMCxURL",
+    "target" : "text_lag_analysis_order_002_TiMCxURL",
+    "targetPort" : "input_port_3",
+    "isWireless" : false
+  }, {
+    "id" : "cubRItEJ",
+    "source" : "text_lag_analysi##GGOfgtv5",
+    "sourcePort" : "Pmgw2pWB",
+    "target" : "text_lag_analysi##eOEpFh35",
+    "targetPort" : "PkYr5QPU",
+    "isWireless" : false
+  }, {
+    "id" : "aXEQlKry",
+    "source" : "text_lag_analysi##HArv8KmB",
+    "sourcePort" : "hy5eMzYl",
+    "target" : "text_lag_analysi##GGOfgtv5",
+    "targetPort" : "XzitKX4G",
+    "isWireless" : false
+  }, {
+    "id" : "ZKBUa918##M5D3sRDR",
+    "source" : "tla_lag_calc_fro##h803ciTl",
+    "sourcePort" : "lxBTQuya",
+    "target" : "text_lag_analysi##HArv8KmB",
+    "targetPort" : "u9O0JlfU",
+    "isWireless" : false
+  }, {
+    "id" : "EpaNuaNW##NoD5GfxC",
+    "source" : "tla_open_daily_p##kg8LItvG",
+    "sourcePort" : "wDM7JA1p",
+    "target" : "tla_lag_calc_fro##h803ciTl",
+    "targetPort" : "sGXxSlVf",
+    "isWireless" : false
+  }, {
+    "id" : "Gy94FFw4",
+    "source" : "tla_lag_calc_gro##ihH5n435",
+    "sourcePort" : "iY4CnMg2",
+    "target" : "tla_lag_calc_fro##h803ciTl",
+    "targetPort" : "nbH06JX4",
+    "isWireless" : false
+  }, {
+    "id" : "zzMP0bKO",
+    "source" : "tla_open_daily_f##BJJKNZ4m",
+    "sourcePort" : "ZQEHGtYu",
+    "target" : "tla_open_daily_p##kg8LItvG",
+    "targetPort" : "bxJyk3wa",
+    "isWireless" : false
+  }, {
+    "id" : "EGqJxGT0",
+    "source" : "tla_lag_calc_fro##qBZ4DvKK",
+    "sourcePort" : "mZO7UIBM",
+    "target" : "tla_lag_calc_gro##ihH5n435",
+    "targetPort" : "cxeCioHB",
+    "isWireless" : false
+  }, {
+    "id" : "kZFB53U2",
+    "source" : "tla_open_daily_f##nR7ytebR",
+    "sourcePort" : "fdgvO4uT",
+    "target" : "tla_open_daily_f##BJJKNZ4m",
+    "targetPort" : "Qg7sjnBW",
+    "isWireless" : false
+  }, {
+    "id" : "PotqVI77##b4mZaJs5",
+    "source" : "tla_prop_daily_p##rd3OfD7s",
+    "sourcePort" : "DWrj2xnI",
+    "target" : "tla_lag_calc_fro##qBZ4DvKK",
+    "targetPort" : "pmnluu2a",
+    "isWireless" : false
+  }, {
+    "id" : "m7PkbaTj##IRKCnwGq",
+    "source" : "text_sorted_sour##KsdH82g2",
+    "sourcePort" : "whmESwm8",
+    "target" : "tla_open_daily_f##nR7ytebR",
+    "targetPort" : "dWvng6Go",
+    "isWireless" : false
+  }, {
+    "id" : "ZTpM8rNL",
+    "source" : "tla_prop_daily_f##Jb0jFW0Z",
+    "sourcePort" : "qHhA2tDu",
+    "target" : "tla_prop_daily_p##rd3OfD7s",
+    "targetPort" : "FHpSGRHS",
+    "isWireless" : false
+  }, {
+    "id" : "AjOCQYsTEkHrpi3HlZuGJ",
+    "source" : "webdev_sorted_caB0pRkq",
+    "sourcePort" : "output_port_2",
+    "target" : "text_sorted_sour##KsdH82g2",
+    "targetPort" : "sziHDo1n",
+    "isWireless" : false
+  }, {
+    "id" : "p98Uhte4",
+    "source" : "tla_prop_daily_f##jwyzsTXu",
+    "sourcePort" : "R66Sv9LP",
+    "target" : "tla_prop_daily_f##Jb0jFW0Z",
+    "targetPort" : "QecWg21X",
+    "isWireless" : false
+  }, {
+    "id" : "AJk3TCKR##yeyqxyiT",
+    "source" : "text_sorted_sour##KsdH82g2",
+    "sourcePort" : "whmESwm8",
+    "target" : "tla_prop_daily_f##jwyzsTXu",
+    "targetPort" : "yBCDzxwa",
+    "isWireless" : false
+  } ],
+  "component" : "Model"
+}

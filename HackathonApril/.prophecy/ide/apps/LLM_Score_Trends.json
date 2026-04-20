@@ -1,0 +1,301 @@
+{
+  "id" : "LLM_Score_Trends",
+  "metainfo" : {
+    "description" : "",
+    "pipelineId" : "Hack",
+    "parameterSet" : "default"
+  },
+  "definition" : {
+    "template" : [ {
+      "key" : "93ab7d17732d4c6db08a3",
+      "id" : "Text1",
+      "type" : "Text",
+      "properties" : {
+        "content" : "# LLM Benchmark Score Trends\n\nComparing Open (Free) vs Proprietary model performance over time across  benchmark categories.\n\nEach chart shows the top-performing model's rating at each date. The data tables below show which specific models hold the top position."
+      }
+    }, {
+      "key" : "21431eb371f2438daa820",
+      "id" : "line1",
+      "type" : "line",
+      "properties" : {
+        "title" : "Image Edit - Score Trends",
+        "config" : {
+          "xAxisColumn" : "timeline_date",
+          "yAxisColumn" : [ {
+            "name" : "open_top_rating",
+            "agg" : "Max",
+            "color" : "#4CAF50"
+          }, {
+            "name" : "proprietary_top_rating",
+            "agg" : "Max",
+            "color" : "#F44336"
+          } ],
+          "showLegend" : true,
+          "showTooltip" : true,
+          "barAndLineConfig" : {
+            "showGrid" : true
+          },
+          "yAxisConfig" : { }
+        },
+        "type" : "line",
+        "tableId" : "LcwMpdrZSC"
+      }
+    }, {
+      "key" : "b91457571b0b470d8a1c9",
+      "id" : "line2",
+      "type" : "line",
+      "properties" : {
+        "title" : "Image to Video - Score Trends",
+        "config" : {
+          "xAxisColumn" : "timeline_date",
+          "yAxisColumn" : [ {
+            "name" : "open_top_rating",
+            "agg" : "Max",
+            "color" : "#4CAF50"
+          }, {
+            "name" : "proprietary_top_rating",
+            "agg" : "Max",
+            "color" : "#F44336"
+          } ],
+          "showLegend" : true,
+          "showTooltip" : true,
+          "barAndLineConfig" : {
+            "showGrid" : true
+          },
+          "yAxisConfig" : { }
+        },
+        "type" : "line",
+        "tableId" : "yg5wJI8AJX"
+      }
+    }, {
+      "key" : "0e83e648a296492aaa7ff",
+      "id" : "line3",
+      "type" : "line",
+      "properties" : {
+        "title" : "Search - Score Trends",
+        "config" : {
+          "xAxisColumn" : "timeline_date",
+          "yAxisColumn" : [ {
+            "name" : "open_top_rating",
+            "agg" : "Max",
+            "color" : "#4CAF50"
+          }, {
+            "name" : "proprietary_top_rating",
+            "agg" : "Max",
+            "color" : "#F44336"
+          } ],
+          "showLegend" : true,
+          "showTooltip" : true,
+          "barAndLineConfig" : {
+            "showGrid" : true
+          },
+          "yAxisConfig" : { }
+        },
+        "type" : "line",
+        "tableId" : "SXAS9CLBEg"
+      }
+    }, {
+      "key" : "e07c0dd5f9d24daa88572",
+      "id" : "line4",
+      "type" : "line",
+      "properties" : {
+        "title" : "Text - Score Trends",
+        "config" : {
+          "xAxisColumn" : "timeline_date",
+          "yAxisColumn" : [ {
+            "name" : "open_top_rating",
+            "agg" : "Max",
+            "color" : "#4CAF50"
+          }, {
+            "name" : "proprietary_top_rating",
+            "agg" : "Max",
+            "color" : "#F44336"
+          } ],
+          "showLegend" : true,
+          "showTooltip" : true,
+          "barAndLineConfig" : {
+            "showGrid" : true
+          },
+          "yAxisConfig" : { }
+        },
+        "type" : "line",
+        "tableId" : "aLWCgJ0vR9"
+      }
+    }, {
+      "key" : "d00871c1a9d147dd93daf",
+      "id" : "line5",
+      "type" : "line",
+      "properties" : {
+        "title" : "Text to Image - Score Trends",
+        "config" : {
+          "xAxisColumn" : "timeline_date",
+          "yAxisColumn" : [ {
+            "name" : "open_top_rating",
+            "agg" : "Max",
+            "color" : "#4CAF50"
+          }, {
+            "name" : "proprietary_top_rating",
+            "agg" : "Max",
+            "color" : "#F44336"
+          } ],
+          "showLegend" : true,
+          "showTooltip" : true,
+          "barAndLineConfig" : {
+            "showGrid" : true
+          },
+          "yAxisConfig" : { }
+        },
+        "type" : "line",
+        "tableId" : "69XvP1FNsB"
+      }
+    }, {
+      "key" : "1a04916b00714a3c9e7cf",
+      "id" : "line6",
+      "type" : "line",
+      "properties" : {
+        "title" : "Text to Video - Score Trends",
+        "config" : {
+          "xAxisColumn" : "timeline_date",
+          "yAxisColumn" : [ {
+            "name" : "open_top_rating",
+            "agg" : "Max",
+            "color" : "#4CAF50"
+          }, {
+            "name" : "proprietary_top_rating",
+            "agg" : "Max",
+            "color" : "#F44336"
+          } ],
+          "showLegend" : true,
+          "showTooltip" : true,
+          "barAndLineConfig" : {
+            "showGrid" : true
+          },
+          "yAxisConfig" : { }
+        },
+        "type" : "line",
+        "tableId" : "vjhj6ctw0d"
+      }
+    }, {
+      "key" : "1167f1feb9834c3bacd16",
+      "id" : "line7",
+      "type" : "line",
+      "properties" : {
+        "title" : "Vision - Score Trends",
+        "config" : {
+          "xAxisColumn" : "timeline_date",
+          "yAxisColumn" : [ {
+            "name" : "open_top_rating",
+            "agg" : "Max",
+            "color" : "#4CAF50"
+          }, {
+            "name" : "proprietary_top_rating",
+            "agg" : "Max",
+            "color" : "#F44336"
+          } ],
+          "showLegend" : true,
+          "showTooltip" : true,
+          "barAndLineConfig" : {
+            "showGrid" : true
+          },
+          "yAxisConfig" : { }
+        },
+        "type" : "line",
+        "tableId" : "VKVKHo0hzn"
+      }
+    }, {
+      "key" : "16d267bbe6d94692a4258",
+      "id" : "line8",
+      "type" : "line",
+      "properties" : {
+        "title" : "Web Development - Score Trends",
+        "config" : {
+          "xAxisColumn" : "timeline_date",
+          "yAxisColumn" : [ {
+            "name" : "open_top_rating",
+            "agg" : "Max",
+            "color" : "#4CAF50"
+          }, {
+            "name" : "proprietary_top_rating",
+            "agg" : "Max",
+            "color" : "#F44336"
+          } ],
+          "showLegend" : true,
+          "showTooltip" : true,
+          "barAndLineConfig" : {
+            "showGrid" : true
+          },
+          "yAxisConfig" : { }
+        },
+        "type" : "line",
+        "tableId" : "m4mZtp4r12"
+      }
+    }, {
+      "key" : "7eee118543ff4bbb9d58f",
+      "id" : "Text2",
+      "type" : "Text",
+      "properties" : {
+        "content" : "## How Far Behind Are Free Models?\n\nThis analysis shows how many days the top free (open) model lags behind proprietary models. For example, if today's top free model score equals what the top proprietary model achieved 30 days ago, the lag is 30 days."
+      }
+    }, {
+      "key" : "8771d5b1657347599e3fc",
+      "id" : "line9",
+      "type" : "line",
+      "properties" : {
+        "title" : "Text - Days Free Models Are Behind",
+        "config" : {
+          "xAxisColumn" : "timeline_date",
+          "yAxisColumn" : [ {
+            "name" : "days_behind",
+            "agg" : "Max",
+            "color" : "#FF9800"
+          } ],
+          "showLegend" : true,
+          "showTooltip" : true,
+          "barAndLineConfig" : {
+            "showGrid" : true
+          },
+          "yAxisConfig" : { }
+        },
+        "type" : "line",
+        "tableId" : "5vepkqTLDS"
+      }
+    }, {
+      "key" : "0943fbc9d2d447f0bbed9",
+      "id" : "DataPreview1",
+      "type" : "DataPreview",
+      "properties" : {
+        "columns" : [ {
+          "key" : "timeline_date",
+          "column" : "timeline_date",
+          "label" : "Date",
+          "selected" : true
+        }, {
+          "key" : "open_model",
+          "column" : "open_model",
+          "label" : "Top Free Model",
+          "selected" : true
+        }, {
+          "key" : "open_rating",
+          "column" : "open_rating",
+          "label" : "Free Rating",
+          "selected" : true
+        }, {
+          "key" : "days_behind",
+          "column" : "days_behind",
+          "label" : "Days Behind",
+          "selected" : true
+        } ],
+        "title" : "Text - Free Model Lag Details",
+        "tableId" : "5vepkqTLDS"
+      }
+    }, {
+      "key" : "ad758abea9594975a12c9",
+      "id" : "Text3",
+      "type" : "Text",
+      "properties" : {
+        "content" : "## Key Insight: The Plateau Effect\n\n**Why Paid Models Lead Today:**\nProprietary models currently outperform free alternatives because we are in a rapid innovation phase. Companies with significant R&D budgets can invest heavily in compute, data, and talent to push the boundaries of what's possible. This creates a performance gap where paid models consistently achieve higher benchmark scores.\n\n**The Opportunity Window:**\nThis gap represents a temporary competitive advantage. As long as there is substantial room for improvement, well-funded proprietary labs can stay ahead by iterating faster and deploying more resources.\n\n**The Inevitable Shift:**\nHowever, once model performance begins to plateau and approaches theoretical or practical limits, the dynamics will change dramatically:\n\n1. **Diminishing Returns**: When improvements become incremental rather than exponential, the advantage of massive R&D spending decreases\n2. **Knowledge Diffusion**: Techniques and architectures eventually become public through papers, open-source releases, and researcher mobility\n3. **Cost-Performance Trade-off**: Users will increasingly choose free models that deliver \"good enough\" performance at zero cost\n4. **Community Innovation**: Open-source communities can collectively match or exceed corporate R&D through distributed collaboration\n\n**Conclusion:**\nThe current dominance of paid models is a function of the innovation curve, not an inherent superiority. As the field matures and plateaus, expect free and open-source models to close the gap and eventually dominate through accessibility, transparency, and community-driven improvement."
+      }
+    } ]
+  },
+  "instances" : { }
+}

@@ -1,0 +1,737 @@
+name: HackathonApril
+description: ''
+version: 0.0.1
+author: mv.kaarthikraja@prophecy.io
+language: sql
+buildSystem: ''
+buildSystemDetails: null
+pipelines: {}
+datasets: {}
+templates: {}
+jobs: {}
+gemContainer:
+  languageVersion: ''
+  gemLibsVersion: ''
+  gems: {}
+  dependencies: null
+functions:
+  author: null
+  createdAt: '2026-04-17 15:56:28'
+  udfs: {}
+  udafs: {}
+  expressions: {}
+  airflowFunctions: {}
+  businessRules: {}
+subgraphs: {}
+sqlModels: {}
+sqlSnapshots: {}
+sqlTests: {}
+sqlMacros:
+  .prophecy/metadata/sqlmacros/generate_schema_name:
+    name: generate_schema_name
+    macroType: expression
+    description: null
+    author: mv.kaarthikraja@prophecy.io
+    files:
+    - macros/generate_schema_name.sql
+    - .prophecy/ide/macros/generate_schema_name.json
+    createdAt: '2026-04-17 15:56:34'
+  .prophecy/metadata/sqlmacros/prophecy_tmp_source:
+    name: prophecy_tmp_source
+    macroType: expression
+    description: null
+    author: mv.kaarthikraja@prophecy.io
+    files:
+    - macros/prophecy_tmp_source.sql
+    - .prophecy/ide/macros/prophecy_tmp_source.json
+    createdAt: '2026-04-17 16:03:56'
+  .prophecy/metadata/sqlmacros/top_model_timeseries:
+    name: top_model_timeseries
+    macroType: query
+    description: null
+    author: mv.kaarthikraja@prophecy.io
+    files:
+    - macros/top_model_timeseries.sql
+    - .prophecy/ide/macros/top_model_timeseries.json
+    - macros/macros.yml
+    createdAt: '2026-04-17 16:15:11'
+  .prophecy/metadata/sqlmacros/all_models_timeseries:
+    name: all_models_timeseries
+    macroType: query
+    description: null
+    author: mv.kaarthikraja@prophecy.io
+    files:
+    - macros/all_models_timeseries.sql
+    - .prophecy/ide/macros/all_models_timeseries.json
+    - macros/macros.yml
+    createdAt: '2026-04-17 16:56:02'
+sqlSeeds:
+  .prophecy/metadata/sqlseeds/document:
+    name: document
+    schema:
+      entityType: ''
+      providerType: ProphecyManaged
+      fields:
+      - name: model_name
+        dataType:
+          type: String
+      - name: organization
+        dataType:
+          type: String
+      - name: license
+        dataType:
+          type: String
+      - name: rating
+        dataType:
+          type: Decimal
+      - name: rating_lower
+        dataType:
+          type: Decimal
+      - name: rating_upper
+        dataType:
+          type: Decimal
+      - name: variance
+        dataType:
+          type: Decimal
+      - name: vote_count
+        dataType:
+          type: Integer
+      - name: rank
+        dataType:
+          type: Integer
+      - name: category
+        dataType:
+          type: String
+      - name: leaderboard_publish_date
+        dataType:
+          type: Date
+    description: null
+    author: mv.kaarthikraja@prophecy.io
+    files:
+    - seeds/document.csv
+    createdAt: '2026-04-17 16:00:22'
+  .prophecy/metadata/sqlseeds/document_style_control:
+    name: document_style_control
+    schema:
+      entityType: ''
+      providerType: ProphecyManaged
+      fields:
+      - name: model_name
+        dataType:
+          type: String
+      - name: organization
+        dataType:
+          type: String
+      - name: license
+        dataType:
+          type: String
+      - name: rating
+        dataType:
+          type: Decimal
+      - name: rating_lower
+        dataType:
+          type: Decimal
+      - name: rating_upper
+        dataType:
+          type: Decimal
+      - name: variance
+        dataType:
+          type: Decimal
+      - name: vote_count
+        dataType:
+          type: Integer
+      - name: rank
+        dataType:
+          type: Integer
+      - name: category
+        dataType:
+          type: String
+      - name: leaderboard_publish_date
+        dataType:
+          type: Date
+    description: null
+    author: mv.kaarthikraja@prophecy.io
+    files:
+    - seeds/document_style_control.csv
+    createdAt: '2026-04-17 16:00:22'
+  .prophecy/metadata/sqlseeds/image_edit:
+    name: image_edit
+    schema:
+      entityType: ''
+      providerType: ProphecyManaged
+      fields:
+      - name: model_name
+        dataType:
+          type: String
+      - name: organization
+        dataType:
+          type: String
+      - name: license
+        dataType:
+          type: String
+      - name: rating
+        dataType:
+          type: Decimal
+      - name: rating_lower
+        dataType:
+          type: Decimal
+      - name: rating_upper
+        dataType:
+          type: Decimal
+      - name: variance
+        dataType:
+          type: Decimal
+      - name: vote_count
+        dataType:
+          type: Integer
+      - name: rank
+        dataType:
+          type: Integer
+      - name: category
+        dataType:
+          type: String
+      - name: leaderboard_publish_date
+        dataType:
+          type: Date
+    description: null
+    author: mv.kaarthikraja@prophecy.io
+    files:
+    - seeds/image_edit.csv
+    createdAt: '2026-04-17 16:00:22'
+  .prophecy/metadata/sqlseeds/image_to_video:
+    name: image_to_video
+    schema:
+      entityType: ''
+      providerType: ProphecyManaged
+      fields:
+      - name: model_name
+        dataType:
+          type: String
+      - name: organization
+        dataType:
+          type: String
+      - name: license
+        dataType:
+          type: String
+      - name: rating
+        dataType:
+          type: Decimal
+      - name: rating_lower
+        dataType:
+          type: Decimal
+      - name: rating_upper
+        dataType:
+          type: Decimal
+      - name: variance
+        dataType:
+          type: Decimal
+      - name: vote_count
+        dataType:
+          type: Integer
+      - name: rank
+        dataType:
+          type: Integer
+      - name: category
+        dataType:
+          type: String
+      - name: leaderboard_publish_date
+        dataType:
+          type: Date
+    description: null
+    author: mv.kaarthikraja@prophecy.io
+    files:
+    - seeds/image_to_video.csv
+    createdAt: '2026-04-17 16:00:22'
+  .prophecy/metadata/sqlseeds/search:
+    name: search
+    schema:
+      entityType: ''
+      providerType: ProphecyManaged
+      fields:
+      - name: model_name
+        dataType:
+          type: String
+      - name: organization
+        dataType:
+          type: String
+      - name: license
+        dataType:
+          type: String
+      - name: rating
+        dataType:
+          type: Decimal
+      - name: rating_lower
+        dataType:
+          type: Decimal
+      - name: rating_upper
+        dataType:
+          type: Decimal
+      - name: variance
+        dataType:
+          type: Decimal
+      - name: vote_count
+        dataType:
+          type: Integer
+      - name: rank
+        dataType:
+          type: Integer
+      - name: category
+        dataType:
+          type: String
+      - name: leaderboard_publish_date
+        dataType:
+          type: Date
+    description: null
+    author: mv.kaarthikraja@prophecy.io
+    files:
+    - seeds/search.csv
+    createdAt: '2026-04-17 16:00:22'
+  .prophecy/metadata/sqlseeds/search_style_control:
+    name: search_style_control
+    schema:
+      entityType: ''
+      providerType: ProphecyManaged
+      fields:
+      - name: model_name
+        dataType:
+          type: String
+      - name: organization
+        dataType:
+          type: String
+      - name: license
+        dataType:
+          type: String
+      - name: rating
+        dataType:
+          type: Decimal
+      - name: rating_lower
+        dataType:
+          type: Decimal
+      - name: rating_upper
+        dataType:
+          type: Decimal
+      - name: variance
+        dataType:
+          type: Decimal
+      - name: vote_count
+        dataType:
+          type: Integer
+      - name: rank
+        dataType:
+          type: Integer
+      - name: category
+        dataType:
+          type: String
+      - name: leaderboard_publish_date
+        dataType:
+          type: Date
+    description: null
+    author: mv.kaarthikraja@prophecy.io
+    files:
+    - seeds/search_style_control.csv
+    createdAt: '2026-04-17 16:00:22'
+  .prophecy/metadata/sqlseeds/text_to_image:
+    name: text_to_image
+    schema:
+      entityType: ''
+      providerType: ProphecyManaged
+      fields:
+      - name: model_name
+        dataType:
+          type: String
+      - name: organization
+        dataType:
+          type: String
+      - name: license
+        dataType:
+          type: String
+      - name: rating
+        dataType:
+          type: Decimal
+      - name: rating_lower
+        dataType:
+          type: Decimal
+      - name: rating_upper
+        dataType:
+          type: Decimal
+      - name: variance
+        dataType:
+          type: Decimal
+      - name: vote_count
+        dataType:
+          type: Integer
+      - name: rank
+        dataType:
+          type: Integer
+      - name: category
+        dataType:
+          type: String
+      - name: leaderboard_publish_date
+        dataType:
+          type: Date
+    description: null
+    author: mv.kaarthikraja@prophecy.io
+    files:
+    - seeds/text_to_image.csv
+    createdAt: '2026-04-17 16:00:22'
+  .prophecy/metadata/sqlseeds/text_to_video:
+    name: text_to_video
+    schema:
+      entityType: ''
+      providerType: ProphecyManaged
+      fields:
+      - name: model_name
+        dataType:
+          type: String
+      - name: organization
+        dataType:
+          type: String
+      - name: license
+        dataType:
+          type: String
+      - name: rating
+        dataType:
+          type: Decimal
+      - name: rating_lower
+        dataType:
+          type: Decimal
+      - name: rating_upper
+        dataType:
+          type: Decimal
+      - name: variance
+        dataType:
+          type: Decimal
+      - name: vote_count
+        dataType:
+          type: Integer
+      - name: rank
+        dataType:
+          type: Integer
+      - name: category
+        dataType:
+          type: String
+      - name: leaderboard_publish_date
+        dataType:
+          type: Date
+    description: null
+    author: mv.kaarthikraja@prophecy.io
+    files:
+    - seeds/text_to_video.csv
+    createdAt: '2026-04-17 16:00:22'
+  .prophecy/metadata/sqlseeds/video_edit:
+    name: video_edit
+    schema:
+      entityType: ''
+      providerType: ProphecyManaged
+      fields:
+      - name: model_name
+        dataType:
+          type: String
+      - name: organization
+        dataType:
+          type: String
+      - name: license
+        dataType:
+          type: String
+      - name: rating
+        dataType:
+          type: Decimal
+      - name: rating_lower
+        dataType:
+          type: Decimal
+      - name: rating_upper
+        dataType:
+          type: Decimal
+      - name: variance
+        dataType:
+          type: Decimal
+      - name: vote_count
+        dataType:
+          type: Integer
+      - name: rank
+        dataType:
+          type: Integer
+      - name: category
+        dataType:
+          type: String
+      - name: leaderboard_publish_date
+        dataType:
+          type: Date
+    description: null
+    author: mv.kaarthikraja@prophecy.io
+    files:
+    - seeds/video_edit.csv
+    createdAt: '2026-04-17 16:00:22'
+  .prophecy/metadata/sqlseeds/vision:
+    name: vision
+    schema:
+      entityType: ''
+      providerType: ProphecyManaged
+      fields:
+      - name: model_name
+        dataType:
+          type: String
+      - name: organization
+        dataType:
+          type: String
+      - name: license
+        dataType:
+          type: String
+      - name: rating
+        dataType:
+          type: Decimal
+      - name: rating_lower
+        dataType:
+          type: Decimal
+      - name: rating_upper
+        dataType:
+          type: Decimal
+      - name: variance
+        dataType:
+          type: Decimal
+      - name: vote_count
+        dataType:
+          type: Integer
+      - name: rank
+        dataType:
+          type: Integer
+      - name: category
+        dataType:
+          type: String
+      - name: leaderboard_publish_date
+        dataType:
+          type: Date
+    description: null
+    author: mv.kaarthikraja@prophecy.io
+    files:
+    - seeds/vision.csv
+    createdAt: '2026-04-17 16:00:22'
+  .prophecy/metadata/sqlseeds/vision_style_control:
+    name: vision_style_control
+    schema:
+      entityType: ''
+      providerType: ProphecyManaged
+      fields:
+      - name: model_name
+        dataType:
+          type: String
+      - name: organization
+        dataType:
+          type: String
+      - name: license
+        dataType:
+          type: String
+      - name: rating
+        dataType:
+          type: Decimal
+      - name: rating_lower
+        dataType:
+          type: Decimal
+      - name: rating_upper
+        dataType:
+          type: Decimal
+      - name: variance
+        dataType:
+          type: Decimal
+      - name: vote_count
+        dataType:
+          type: Integer
+      - name: rank
+        dataType:
+          type: Integer
+      - name: category
+        dataType:
+          type: String
+      - name: leaderboard_publish_date
+        dataType:
+          type: Date
+    description: null
+    author: mv.kaarthikraja@prophecy.io
+    files:
+    - seeds/vision_style_control.csv
+    createdAt: '2026-04-17 16:00:22'
+  .prophecy/metadata/sqlseeds/webdev:
+    name: webdev
+    schema:
+      entityType: ''
+      providerType: ProphecyManaged
+      fields:
+      - name: model_name
+        dataType:
+          type: String
+      - name: organization
+        dataType:
+          type: String
+      - name: license
+        dataType:
+          type: String
+      - name: rating
+        dataType:
+          type: Decimal
+      - name: rating_lower
+        dataType:
+          type: Decimal
+      - name: rating_upper
+        dataType:
+          type: Decimal
+      - name: variance
+        dataType:
+          type: Decimal
+      - name: vote_count
+        dataType:
+          type: Integer
+      - name: rank
+        dataType:
+          type: Integer
+      - name: category
+        dataType:
+          type: String
+      - name: leaderboard_publish_date
+        dataType:
+          type: Date
+    description: null
+    author: mv.kaarthikraja@prophecy.io
+    files:
+    - seeds/webdev.csv
+    createdAt: '2026-04-17 16:00:22'
+sqlSources:
+  .prophecy/metadata/sqlsources/default_mv_kaarthikraja_prophecy_io_main:
+    name: default_mv_kaarthikraja_prophecy_io_main
+    description: null
+    author: mv.kaarthikraja@prophecy.io
+    files:
+    - prophecy-sources/sources.yml
+    createdAt: '2026-04-17 16:01:58'
+    tables:
+    - name: text
+      schema:
+        entityType: ''
+        providerType: ProphecyManaged
+        fields:
+        - name: model_name
+          dataType:
+            type: String
+        - name: organization
+          dataType:
+            type: String
+        - name: license
+          dataType:
+            type: String
+        - name: rating
+          dataType:
+            type: Double
+        - name: rating_lower
+          dataType:
+            type: Double
+        - name: rating_upper
+          dataType:
+            type: Double
+        - name: variance
+          dataType:
+            type: Double
+        - name: vote_count
+          dataType:
+            type: Double
+        - name: rank
+          dataType:
+            type: Double
+        - name: category
+          dataType:
+            type: String
+        - name: leaderboard_publish_date
+          dataType:
+            type: Date
+      description: null
+      author: mv.kaarthikraja@prophecy.io
+      createdAt: '2026-04-17 16:03:35'
+      tableType: table
+  .prophecy/metadata/sqlsources/default_mv_kaarthikraja_prophecy_io_schema:
+    name: default_mv_kaarthikraja_prophecy_io_schema
+    description: null
+    author: mv.kaarthikraja@prophecy.io
+    files:
+    - prophecy-sources/sources.yml
+    createdAt: '2026-04-17 18:10:19'
+    tables:
+    - name: text_sorted
+      schema:
+        entityType: ''
+        providerType: ProphecyManaged
+        fields:
+        - name: timeline_date
+          dataType:
+            type: Date
+        - name: category
+          dataType:
+            type: String
+        - name: open_top_rating
+          dataType:
+            type: Double
+        - name: proprietary_top_rating
+          dataType:
+            type: Double
+        - name: open_top_model
+          dataType:
+            type: String
+        - name: proprietary_top_model
+          dataType:
+            type: String
+      description: null
+      author: mv.kaarthikraja@prophecy.io
+      createdAt: '2026-04-17 18:10:19'
+      tableType: table
+sqlUnreferencedSources: {}
+sqlPipeline:
+  name: sqlPipeline
+  description: null
+  author: mv.kaarthikraja@prophecy.io
+  createdAt: '2026-04-17 15:56:28'
+dependencies: []
+projectDependencies:
+  '22':
+    projectUID: 22
+    projectName: prophecy_basics
+    repositoryPath: gitUri=https://github.com/prophecy-io/prophecy-basics&subPath=
+    version: 1.0.11
+    isDefault: true
+    author: null
+    createdAt: '2026-04-17 15:56:27'
+flags:
+  shouldAddDefaultDependenciesIfAbsent: true
+pipelineConfigurations: {}
+projectConfigurations: {}
+sqlOrchestratorPipelines:
+  .prophecy/metadata/sqlorchestratorpipeline/Hack:
+    name: Hack
+    schema: null
+    description: null
+    author: mv.kaarthikraja@prophecy.io
+    files:
+    - .prophecy/ide/pipelines/Hack.json
+    - pipelines/Hack.py
+    - models/Hack/schema.yml
+    - models/Hack/Hack__search_sorted.sql
+    - models/Hack/Hack__video_edit_sorted.sql
+    - models/Hack/Hack__vision_sorted.sql
+    - models/Hack/Hack__text_to_video_sorted.sql
+    - models/Hack/Hack__document_sorted.sql
+    - models/Hack/Hack__image_edit_sorted.sql
+    - models/Hack/Hack__vision_style_control_sorted.sql
+    - models/Hack/Hack__image_to_video_sorted.sql
+    - models/Hack/Hack__text_to_image_sorted.sql
+    - models/Hack/Hack__search_style_control_sorted.sql
+    - models/Hack/Hack__document_style_control_sorted.sql
+    - models/Hack/Hack__webdev_sorted.sql
+    - models/Hack/Hack__text_sorted_table.sql
+    - models/Hack/Hack__text_lag_analysis_order_002.sql
+    createdAt: '2026-04-17 16:03:56'
+sqlBusinessApps:
+  .prophecy/metadata/sqlbusinessapp/LLM_Score_Trends:
+    name: LLM_Score_Trends
+    schema: null
+    description: null
+    author: mv.kaarthikraja@prophecy.io
+    files:
+    - apps/LLM_Score_Trends.json
+    createdAt: '2026-04-17 17:43:23'
+    sqlOrchestrationPipelineName: Hack

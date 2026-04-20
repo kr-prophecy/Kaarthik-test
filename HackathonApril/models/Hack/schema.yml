@@ -1,0 +1,45 @@
+---
+version: 2
+models:
+- name: "Hack__text_to_video_sorted"
+  tags:
+  - "prophecy_temp"
+- name: "Hack__search_style_control_sorted"
+  tags:
+  - "prophecy_temp"
+- name: "Hack__document_style_control_sorted"
+  tags:
+  - "prophecy_temp"
+- name: "Hack__vision_style_control_sorted"
+  tags:
+  - "prophecy_temp"
+- name: "Hack__webdev_sorted"
+  tags:
+  - "prophecy_temp"
+- name: "Hack__vision_sorted"
+  tags:
+  - "prophecy_temp"
+- name: "Hack__image_to_video_sorted"
+  tags:
+  - "prophecy_temp"
+- name: "Hack__video_edit_sorted"
+  tags:
+  - "prophecy_temp"
+- name: "Hack__image_edit_sorted"
+  tags:
+  - "prophecy_temp"
+- name: "Hack__search_sorted"
+  tags:
+  - "prophecy_temp"
+- name: "Hack__text_to_image_sorted"
+  tags:
+  - "prophecy_temp"
+- name: "Hack__document_sorted"
+  tags:
+  - "prophecy_temp"
+- name: "Hack__text_lag_analysis_order_002"
+  tags:
+  - "prophecy_temp"
+- name: "Hack__text_sorted_table"
+  tags:
+  - "prophecy_temp"

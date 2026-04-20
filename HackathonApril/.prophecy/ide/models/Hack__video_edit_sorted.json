@@ -1,0 +1,584 @@
+{
+  "id" : "Hack__video_edit_sorted",
+  "metainfo" : {
+    "label" : "Hack__video_edit_sorted",
+    "autoLayout" : true,
+    "staleState" : "none",
+    "sourceSuggestions" : {
+      "sources" : [ ]
+    },
+    "graphConfig" : {
+      "entityConfig" : {
+        "materialized" : "ephemeral",
+        "database" : "\"default_mv_kaarthikraja_prophecy_io\"",
+        "schema" : "\"schema\"",
+        "type" : "ModelConfig"
+      }
+    },
+    "version" : 3
+  },
+  "processes" : {
+    "video_edit_sorted_pvRoHGo1" : {
+      "id" : "video_edit_sorted_pvRoHGo1",
+      "component" : "TargetModel",
+      "metadata" : {
+        "label" : "video_edit_sorted"
+      },
+      "properties" : {
+        "customQueryDisabled" : true,
+        "customQuery" : false,
+        "incrementalEditorDisabled" : true,
+        "query" : "\nSELECT *\n\nFROM video_edit_sorted\n\n",
+        "isModel" : true,
+        "incrementalKey" : false,
+        "incremental" : {
+          "expression" : "true"
+        }
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "input_port_0",
+          "slug" : "input_port_0"
+        } ],
+        "outputs" : [ {
+          "id" : "output_port_0",
+          "slug" : "output_port_0"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "video_edit_combi##X5XDT5ke" : {
+      "id" : "video_edit_combi##X5XDT5ke",
+      "component" : "Aggregate",
+      "metadata" : {
+        "label" : "video_edit_combined",
+        "x" : 1020,
+        "y" : 3320,
+        "phase" : 0
+      },
+      "properties" : {
+        "aggregate" : [ {
+          "expression" : {
+            "expression" : "timeline_date"
+          },
+          "_row_id" : "588744607"
+        }, {
+          "expression" : {
+            "expression" : "category"
+          },
+          "_row_id" : "559996704"
+        }, {
+          "expression" : {
+            "expression" : "MAX(CASE\n  WHEN is_proprietary = FALSE\n    THEN top_rating\nEND)"
+          },
+          "alias" : "open_top_rating",
+          "_row_id" : "1680411560"
+        }, {
+          "expression" : {
+            "expression" : "MAX(CASE\n  WHEN is_proprietary = TRUE\n    THEN top_rating\nEND)"
+          },
+          "alias" : "proprietary_top_rating",
+          "_row_id" : "1437242459"
+        }, {
+          "expression" : {
+            "expression" : "MAX(CASE\n  WHEN is_proprietary = FALSE\n    THEN top_model\nEND)"
+          },
+          "alias" : "open_top_model",
+          "_row_id" : "1454521838"
+        }, {
+          "expression" : {
+            "expression" : "MAX(CASE\n  WHEN is_proprietary = TRUE\n    THEN top_model\nEND)"
+          },
+          "alias" : "proprietary_top_model",
+          "_row_id" : "988392824"
+        } ],
+        "allowSelection" : true,
+        "condition" : {
+          "expression" : ""
+        },
+        "activeTab" : "aggregate",
+        "columnsSelector" : [ "LRJnS1iK##timeline_date", "LRJnS1iK##category", "LRJnS1iK##is_proprietary", "LRJnS1iK##top_rating", "LRJnS1iK##top_model" ],
+        "groupBy" : [ {
+          "expression" : {
+            "expression" : "timeline_date"
+          },
+          "_row_id" : "1790439051"
+        }, {
+          "expression" : {
+            "expression" : "category"
+          },
+          "_row_id" : "1744276566"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "LRJnS1iK",
+          "slug" : "video_edit_union"
+        } ],
+        "outputs" : [ {
+          "id" : "mUZ1rINy",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "veo_open_top_mod##Z5dSQ3yw" : {
+      "id" : "veo_open_top_mod##Z5dSQ3yw",
+      "component" : "Macro",
+      "metadata" : {
+        "label" : "veo_open_top_model",
+        "x" : 620,
+        "y" : 3220,
+        "phase" : 0
+      },
+      "properties" : {
+        "macroName" : "top_model_timeseries",
+        "parameters" : [ {
+          "name" : "source_relation",
+          "value" : "'veo_open'"
+        } ],
+        "projectName" : "HackathonApril"
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "o62x0kDB",
+          "slug" : "veo_open"
+        } ],
+        "outputs" : [ {
+          "id" : "Az5EkBUr",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "v5aAAyrAov" : {
+      "id" : "v5aAAyrAov",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "video_edit_seed",
+        "x" : 20,
+        "y" : 3320,
+        "phase" : 0
+      },
+      "properties" : {
+        "table" : {
+          "name" : "video_edit",
+          "sourceType" : "Seed"
+        }
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "IZHvaTSC94",
+          "slug" : "out0"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "vep_proprietary##DqTJBPdu" : {
+      "id" : "vep_proprietary##DqTJBPdu",
+      "component" : "Filter",
+      "metadata" : {
+        "label" : "vep_proprietary",
+        "x" : 420,
+        "y" : 3420,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ "DNfUqxep##is_proprietary" ],
+        "condition" : {
+          "expression" : "is_proprietary = TRUE"
+        }
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "DNfUqxep",
+          "slug" : "vep_reformat"
+        } ],
+        "outputs" : [ {
+          "id" : "TyEJMUuY",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "video_edit_sorte##CB78qCFi" : {
+      "id" : "video_edit_sorte##CB78qCFi",
+      "component" : "OrderBy",
+      "metadata" : {
+        "label" : "video_edit_sorted",
+        "x" : 1220,
+        "y" : 3320,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ "ZtLTYD8v##timeline_date" ],
+        "orders" : [ {
+          "expression" : {
+            "expression" : "timeline_date"
+          },
+          "sortType" : "asc"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "ZtLTYD8v",
+          "slug" : "video_edit_combined"
+        } ],
+        "outputs" : [ {
+          "id" : "pvRoHGo1",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "vep_proprietary_##SLsgr29s" : {
+      "id" : "vep_proprietary_##SLsgr29s",
+      "component" : "Macro",
+      "metadata" : {
+        "label" : "vep_proprietary_top_model",
+        "x" : 620,
+        "y" : 3420,
+        "phase" : 0
+      },
+      "properties" : {
+        "macroName" : "top_model_timeseries",
+        "parameters" : [ {
+          "name" : "source_relation",
+          "value" : "'vep_proprietary'"
+        } ],
+        "projectName" : "HackathonApril"
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "etSORwRG",
+          "slug" : "vep_proprietary"
+        } ],
+        "outputs" : [ {
+          "id" : "yYWvYaVr",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "vep_reformat##Aap8rwcC" : {
+      "id" : "vep_reformat##Aap8rwcC",
+      "component" : "Reformat",
+      "metadata" : {
+        "label" : "vep_reformat",
+        "x" : 220,
+        "y" : 3420,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ "JKL4LXWe##model_name", "JKL4LXWe##organization", "JKL4LXWe##license", "JKL4LXWe##rating", "JKL4LXWe##rating_lower", "JKL4LXWe##rating_upper", "JKL4LXWe##variance", "JKL4LXWe##vote_count", "JKL4LXWe##rank", "JKL4LXWe##category", "JKL4LXWe##leaderboard_publish_date" ],
+        "expressions" : [ {
+          "expression" : {
+            "expression" : "model_name"
+          },
+          "_row_id" : "1930436834"
+        }, {
+          "expression" : {
+            "expression" : "organization"
+          },
+          "_row_id" : "1422888875"
+        }, {
+          "expression" : {
+            "expression" : "license"
+          },
+          "_row_id" : "267765424"
+        }, {
+          "expression" : {
+            "expression" : "rating"
+          },
+          "_row_id" : "1289542608"
+        }, {
+          "expression" : {
+            "expression" : "rating_lower"
+          },
+          "_row_id" : "1630201524"
+        }, {
+          "expression" : {
+            "expression" : "rating_upper"
+          },
+          "_row_id" : "1996062873"
+        }, {
+          "expression" : {
+            "expression" : "variance"
+          },
+          "_row_id" : "1039988812"
+        }, {
+          "expression" : {
+            "expression" : "vote_count"
+          },
+          "_row_id" : "1706992837"
+        }, {
+          "expression" : {
+            "expression" : "rank"
+          },
+          "_row_id" : "1098283274"
+        }, {
+          "expression" : {
+            "expression" : "category"
+          },
+          "_row_id" : "112911493"
+        }, {
+          "expression" : {
+            "expression" : "leaderboard_publish_date"
+          },
+          "_row_id" : "1536852644"
+        }, {
+          "expression" : {
+            "expression" : "CASE\n  WHEN license = 'Proprietary'\n    THEN TRUE\n  ELSE FALSE\nEND"
+          },
+          "alias" : "is_proprietary",
+          "_row_id" : "1295616047"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "JKL4LXWe",
+          "slug" : "vep_seed"
+        } ],
+        "outputs" : [ {
+          "id" : "oklJDT3d",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "veo_open##xu2DH7Pm" : {
+      "id" : "veo_open##xu2DH7Pm",
+      "component" : "Filter",
+      "metadata" : {
+        "label" : "veo_open",
+        "x" : 420,
+        "y" : 3220,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ "AsOulVK6##is_proprietary" ],
+        "condition" : {
+          "expression" : "is_proprietary = FALSE"
+        }
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "AsOulVK6",
+          "slug" : "veo_reformat"
+        } ],
+        "outputs" : [ {
+          "id" : "tC8kPyOK",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "video_edit_union##CgMvm2K9" : {
+      "id" : "video_edit_union##CgMvm2K9",
+      "component" : "Union",
+      "metadata" : {
+        "label" : "video_edit_union",
+        "x" : 820,
+        "y" : 3320,
+        "phase" : 0
+      },
+      "properties" : {
+        "operationType" : "union",
+        "preserveDuplicates" : true,
+        "useMinus" : false,
+        "inputAliases" : [ "ve_open", "ve_proprietary" ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "wJUqFwhP",
+          "slug" : "ve_open"
+        }, {
+          "id" : "rUKHkiH1",
+          "slug" : "ve_proprietary"
+        } ],
+        "outputs" : [ {
+          "id" : "GpcdZRhl",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "veo_reformat##UpEfhGTL" : {
+      "id" : "veo_reformat##UpEfhGTL",
+      "component" : "Reformat",
+      "metadata" : {
+        "label" : "veo_reformat",
+        "x" : 220,
+        "y" : 3220,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ "Pxv79MRE##model_name", "Pxv79MRE##organization", "Pxv79MRE##license", "Pxv79MRE##rating", "Pxv79MRE##rating_lower", "Pxv79MRE##rating_upper", "Pxv79MRE##variance", "Pxv79MRE##vote_count", "Pxv79MRE##rank", "Pxv79MRE##category", "Pxv79MRE##leaderboard_publish_date" ],
+        "expressions" : [ {
+          "expression" : {
+            "expression" : "model_name"
+          },
+          "_row_id" : "649608597"
+        }, {
+          "expression" : {
+            "expression" : "organization"
+          },
+          "_row_id" : "1471911885"
+        }, {
+          "expression" : {
+            "expression" : "license"
+          },
+          "_row_id" : "2121783617"
+        }, {
+          "expression" : {
+            "expression" : "rating"
+          },
+          "_row_id" : "1423779734"
+        }, {
+          "expression" : {
+            "expression" : "rating_lower"
+          },
+          "_row_id" : "1669509152"
+        }, {
+          "expression" : {
+            "expression" : "rating_upper"
+          },
+          "_row_id" : "614691889"
+        }, {
+          "expression" : {
+            "expression" : "variance"
+          },
+          "_row_id" : "272886967"
+        }, {
+          "expression" : {
+            "expression" : "vote_count"
+          },
+          "_row_id" : "19484474"
+        }, {
+          "expression" : {
+            "expression" : "rank"
+          },
+          "_row_id" : "1939299058"
+        }, {
+          "expression" : {
+            "expression" : "category"
+          },
+          "_row_id" : "985663917"
+        }, {
+          "expression" : {
+            "expression" : "leaderboard_publish_date"
+          },
+          "_row_id" : "310130545"
+        }, {
+          "expression" : {
+            "expression" : "CASE\n  WHEN license = 'Proprietary'\n    THEN TRUE\n  ELSE FALSE\nEND"
+          },
+          "alias" : "is_proprietary",
+          "_row_id" : "1218604871"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "Pxv79MRE",
+          "slug" : "veo_seed"
+        } ],
+        "outputs" : [ {
+          "id" : "GLzZak0u",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    }
+  },
+  "connections" : [ {
+    "id" : "conn_video_edit_sorte##CB78qCFi_pvRoHGo1_video_edit_sorted_pvRoHGo1",
+    "source" : "video_edit_sorte##CB78qCFi",
+    "sourcePort" : "pvRoHGo1",
+    "target" : "video_edit_sorted_pvRoHGo1",
+    "targetPort" : "input_port_0",
+    "isWireless" : false
+  }, {
+    "id" : "vHN38S3z",
+    "source" : "video_edit_combi##X5XDT5ke",
+    "sourcePort" : "mUZ1rINy",
+    "target" : "video_edit_sorte##CB78qCFi",
+    "targetPort" : "ZtLTYD8v",
+    "isWireless" : false
+  }, {
+    "id" : "CjbhvBoB",
+    "source" : "video_edit_union##CgMvm2K9",
+    "sourcePort" : "GpcdZRhl",
+    "target" : "video_edit_combi##X5XDT5ke",
+    "targetPort" : "LRJnS1iK",
+    "isWireless" : false
+  }, {
+    "id" : "b6Uxn5Cv",
+    "source" : "veo_open_top_mod##Z5dSQ3yw",
+    "sourcePort" : "Az5EkBUr",
+    "target" : "video_edit_union##CgMvm2K9",
+    "targetPort" : "wJUqFwhP",
+    "isWireless" : false
+  }, {
+    "id" : "PEi6Cdax",
+    "source" : "vep_proprietary_##SLsgr29s",
+    "sourcePort" : "yYWvYaVr",
+    "target" : "video_edit_union##CgMvm2K9",
+    "targetPort" : "rUKHkiH1",
+    "isWireless" : false
+  }, {
+    "id" : "ksw8R5mz",
+    "source" : "veo_open##xu2DH7Pm",
+    "sourcePort" : "tC8kPyOK",
+    "target" : "veo_open_top_mod##Z5dSQ3yw",
+    "targetPort" : "o62x0kDB",
+    "isWireless" : false
+  }, {
+    "id" : "QgirScvn",
+    "source" : "vep_proprietary##DqTJBPdu",
+    "sourcePort" : "TyEJMUuY",
+    "target" : "vep_proprietary_##SLsgr29s",
+    "targetPort" : "etSORwRG",
+    "isWireless" : false
+  }, {
+    "id" : "YNTSXE1W",
+    "source" : "veo_reformat##UpEfhGTL",
+    "sourcePort" : "GLzZak0u",
+    "target" : "veo_open##xu2DH7Pm",
+    "targetPort" : "AsOulVK6",
+    "isWireless" : false
+  }, {
+    "id" : "gOBcNz94",
+    "source" : "vep_reformat##Aap8rwcC",
+    "sourcePort" : "oklJDT3d",
+    "target" : "vep_proprietary##DqTJBPdu",
+    "targetPort" : "DNfUqxep",
+    "isWireless" : false
+  }, {
+    "id" : "IZHvaTSC94_to_lWNVdrepUE##IBbNCKhe",
+    "source" : "v5aAAyrAov",
+    "sourcePort" : "IZHvaTSC94",
+    "target" : "veo_reformat##UpEfhGTL",
+    "targetPort" : "Pxv79MRE",
+    "isWireless" : false
+  }, {
+    "id" : "IZHvaTSC94_to_lWNVdrepUE##OmI1lJbZ",
+    "source" : "v5aAAyrAov",
+    "sourcePort" : "IZHvaTSC94",
+    "target" : "vep_reformat##Aap8rwcC",
+    "targetPort" : "JKL4LXWe",
+    "isWireless" : false
+  } ],
+  "component" : "Model"
+}

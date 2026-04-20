@@ -1,0 +1,15 @@
+---
+version: 2
+macros:
+- name: "top_model_timeseries"
+  arguments:
+  - name: "source_relation"
+    type: "value"
+    description: "{\"ProphecyType\": \"value\"}"
+  macroType: "query"
+- name: "all_models_timeseries"
+  arguments:
+  - name: "source_relation"
+    type: "value"
+    description: "{\"ProphecyType\": \"value\"}"
+  macroType: "query"

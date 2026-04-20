@@ -1,0 +1,584 @@
+{
+  "id" : "Hack__vision_style_control_sorted",
+  "metainfo" : {
+    "label" : "Hack__vision_style_control_sorted",
+    "autoLayout" : true,
+    "staleState" : "none",
+    "sourceSuggestions" : {
+      "sources" : [ ]
+    },
+    "graphConfig" : {
+      "entityConfig" : {
+        "materialized" : "ephemeral",
+        "database" : "\"default_mv_kaarthikraja_prophecy_io\"",
+        "schema" : "\"schema\"",
+        "type" : "ModelConfig"
+      }
+    },
+    "version" : 3
+  },
+  "processes" : {
+    "vsco_open##kHIHGq9j" : {
+      "id" : "vsco_open##kHIHGq9j",
+      "component" : "Filter",
+      "metadata" : {
+        "label" : "vsco_open",
+        "x" : 420,
+        "y" : 20,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ "ZGLI53JG##is_proprietary" ],
+        "condition" : {
+          "expression" : "is_proprietary = FALSE"
+        }
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "ZGLI53JG",
+          "slug" : "vsco_reformat"
+        } ],
+        "outputs" : [ {
+          "id" : "mkqojIOC",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "vsco_reformat##eYHGowYz" : {
+      "id" : "vsco_reformat##eYHGowYz",
+      "component" : "Reformat",
+      "metadata" : {
+        "label" : "vsco_reformat",
+        "x" : 220,
+        "y" : 20,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ "LlgSdU7s##model_name", "LlgSdU7s##organization", "LlgSdU7s##license", "LlgSdU7s##rating", "LlgSdU7s##rating_lower", "LlgSdU7s##rating_upper", "LlgSdU7s##variance", "LlgSdU7s##vote_count", "LlgSdU7s##rank", "LlgSdU7s##category", "LlgSdU7s##leaderboard_publish_date" ],
+        "expressions" : [ {
+          "expression" : {
+            "expression" : "model_name"
+          },
+          "_row_id" : "1927713003"
+        }, {
+          "expression" : {
+            "expression" : "organization"
+          },
+          "_row_id" : "1307809566"
+        }, {
+          "expression" : {
+            "expression" : "license"
+          },
+          "_row_id" : "1728355748"
+        }, {
+          "expression" : {
+            "expression" : "rating"
+          },
+          "_row_id" : "1635816822"
+        }, {
+          "expression" : {
+            "expression" : "rating_lower"
+          },
+          "_row_id" : "1668632855"
+        }, {
+          "expression" : {
+            "expression" : "rating_upper"
+          },
+          "_row_id" : "533858604"
+        }, {
+          "expression" : {
+            "expression" : "variance"
+          },
+          "_row_id" : "2065165378"
+        }, {
+          "expression" : {
+            "expression" : "vote_count"
+          },
+          "_row_id" : "981558337"
+        }, {
+          "expression" : {
+            "expression" : "rank"
+          },
+          "_row_id" : "957298759"
+        }, {
+          "expression" : {
+            "expression" : "category"
+          },
+          "_row_id" : "841569516"
+        }, {
+          "expression" : {
+            "expression" : "leaderboard_publish_date"
+          },
+          "_row_id" : "2136889854"
+        }, {
+          "expression" : {
+            "expression" : "CASE\n  WHEN license = 'Proprietary'\n    THEN TRUE\n  ELSE FALSE\nEND"
+          },
+          "alias" : "is_proprietary",
+          "_row_id" : "265515112"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "LlgSdU7s",
+          "slug" : "vsco_seed"
+        } ],
+        "outputs" : [ {
+          "id" : "MxzKTpkX",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "vision_style_control_sorted_IWJeYhDM" : {
+      "id" : "vision_style_control_sorted_IWJeYhDM",
+      "component" : "TargetModel",
+      "metadata" : {
+        "label" : "vision_style_control_sorted"
+      },
+      "properties" : {
+        "customQueryDisabled" : true,
+        "customQuery" : false,
+        "incrementalEditorDisabled" : true,
+        "query" : "\nSELECT *\n\nFROM vision_style_control_sorted\n\n",
+        "isModel" : true,
+        "incrementalKey" : false,
+        "incremental" : {
+          "expression" : "true"
+        }
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "input_port_4",
+          "slug" : "input_port_4"
+        } ],
+        "outputs" : [ {
+          "id" : "output_port_4",
+          "slug" : "output_port_4"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "kw3DvCDMfV" : {
+      "id" : "kw3DvCDMfV",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "vision_style_control_seed",
+        "x" : 20,
+        "y" : 120,
+        "phase" : 0
+      },
+      "properties" : {
+        "table" : {
+          "name" : "vision_style_control",
+          "sourceType" : "Seed"
+        }
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "dlZXDXXX2B",
+          "slug" : "out0"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "vision_style_con##Ziehbmji" : {
+      "id" : "vision_style_con##Ziehbmji",
+      "component" : "OrderBy",
+      "metadata" : {
+        "label" : "vision_style_control_sorted",
+        "x" : 1220,
+        "y" : 120,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ "XSXvdPWf##timeline_date" ],
+        "orders" : [ {
+          "expression" : {
+            "expression" : "timeline_date"
+          },
+          "sortType" : "asc"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "XSXvdPWf",
+          "slug" : "vision_style_control_combined"
+        } ],
+        "outputs" : [ {
+          "id" : "IWJeYhDM",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "vscp_proprietary##NCiNjU6U" : {
+      "id" : "vscp_proprietary##NCiNjU6U",
+      "component" : "Filter",
+      "metadata" : {
+        "label" : "vscp_proprietary",
+        "x" : 420,
+        "y" : 220,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ "Yc904wgd##is_proprietary" ],
+        "condition" : {
+          "expression" : "is_proprietary = TRUE"
+        }
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "Yc904wgd",
+          "slug" : "vscp_reformat"
+        } ],
+        "outputs" : [ {
+          "id" : "awgKZp7e",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "vscp_reformat##YymJN3lV" : {
+      "id" : "vscp_reformat##YymJN3lV",
+      "component" : "Reformat",
+      "metadata" : {
+        "label" : "vscp_reformat",
+        "x" : 220,
+        "y" : 220,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ "zmxaLUgW##model_name", "zmxaLUgW##organization", "zmxaLUgW##license", "zmxaLUgW##rating", "zmxaLUgW##rating_lower", "zmxaLUgW##rating_upper", "zmxaLUgW##variance", "zmxaLUgW##vote_count", "zmxaLUgW##rank", "zmxaLUgW##category", "zmxaLUgW##leaderboard_publish_date" ],
+        "expressions" : [ {
+          "expression" : {
+            "expression" : "model_name"
+          },
+          "_row_id" : "1116469696"
+        }, {
+          "expression" : {
+            "expression" : "organization"
+          },
+          "_row_id" : "1615996168"
+        }, {
+          "expression" : {
+            "expression" : "license"
+          },
+          "_row_id" : "399141811"
+        }, {
+          "expression" : {
+            "expression" : "rating"
+          },
+          "_row_id" : "135117561"
+        }, {
+          "expression" : {
+            "expression" : "rating_lower"
+          },
+          "_row_id" : "1588031113"
+        }, {
+          "expression" : {
+            "expression" : "rating_upper"
+          },
+          "_row_id" : "671465479"
+        }, {
+          "expression" : {
+            "expression" : "variance"
+          },
+          "_row_id" : "135573620"
+        }, {
+          "expression" : {
+            "expression" : "vote_count"
+          },
+          "_row_id" : "1243764531"
+        }, {
+          "expression" : {
+            "expression" : "rank"
+          },
+          "_row_id" : "448480263"
+        }, {
+          "expression" : {
+            "expression" : "category"
+          },
+          "_row_id" : "380853759"
+        }, {
+          "expression" : {
+            "expression" : "leaderboard_publish_date"
+          },
+          "_row_id" : "1704055468"
+        }, {
+          "expression" : {
+            "expression" : "CASE\n  WHEN license = 'Proprietary'\n    THEN TRUE\n  ELSE FALSE\nEND"
+          },
+          "alias" : "is_proprietary",
+          "_row_id" : "1988658985"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "zmxaLUgW",
+          "slug" : "vscp_seed"
+        } ],
+        "outputs" : [ {
+          "id" : "JeGb35Ld",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "vision_style_con##LwEdVo4D" : {
+      "id" : "vision_style_con##LwEdVo4D",
+      "component" : "Aggregate",
+      "metadata" : {
+        "label" : "vision_style_control_combined",
+        "x" : 1020,
+        "y" : 120,
+        "phase" : 0
+      },
+      "properties" : {
+        "aggregate" : [ {
+          "expression" : {
+            "expression" : "timeline_date"
+          },
+          "_row_id" : "488018312"
+        }, {
+          "expression" : {
+            "expression" : "category"
+          },
+          "_row_id" : "30470018"
+        }, {
+          "expression" : {
+            "expression" : "MAX(CASE\n  WHEN is_proprietary = FALSE\n    THEN top_rating\nEND)"
+          },
+          "alias" : "open_top_rating",
+          "_row_id" : "136246711"
+        }, {
+          "expression" : {
+            "expression" : "MAX(CASE\n  WHEN is_proprietary = TRUE\n    THEN top_rating\nEND)"
+          },
+          "alias" : "proprietary_top_rating",
+          "_row_id" : "930566499"
+        }, {
+          "expression" : {
+            "expression" : "MAX(CASE\n  WHEN is_proprietary = FALSE\n    THEN top_model\nEND)"
+          },
+          "alias" : "open_top_model",
+          "_row_id" : "1179426799"
+        }, {
+          "expression" : {
+            "expression" : "MAX(CASE\n  WHEN is_proprietary = TRUE\n    THEN top_model\nEND)"
+          },
+          "alias" : "proprietary_top_model",
+          "_row_id" : "639093334"
+        } ],
+        "allowSelection" : true,
+        "condition" : {
+          "expression" : ""
+        },
+        "activeTab" : "aggregate",
+        "columnsSelector" : [ "mMyb5M1W##timeline_date", "mMyb5M1W##category", "mMyb5M1W##is_proprietary", "mMyb5M1W##top_rating", "mMyb5M1W##top_model" ],
+        "groupBy" : [ {
+          "expression" : {
+            "expression" : "timeline_date"
+          },
+          "_row_id" : "270901484"
+        }, {
+          "expression" : {
+            "expression" : "category"
+          },
+          "_row_id" : "2072383544"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "mMyb5M1W",
+          "slug" : "vision_style_control_union"
+        } ],
+        "outputs" : [ {
+          "id" : "DYDDC7AU",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "vsco_open_top_mo##NaVJNv2w" : {
+      "id" : "vsco_open_top_mo##NaVJNv2w",
+      "component" : "Macro",
+      "metadata" : {
+        "label" : "vsco_open_top_model",
+        "x" : 620,
+        "y" : 20,
+        "phase" : 0
+      },
+      "properties" : {
+        "macroName" : "top_model_timeseries",
+        "parameters" : [ {
+          "name" : "source_relation",
+          "value" : "'vsco_open'"
+        } ],
+        "projectName" : "HackathonApril"
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "oeOV9pEq",
+          "slug" : "vsco_open"
+        } ],
+        "outputs" : [ {
+          "id" : "BqtaKOwd",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "vision_style_con##kMav2Re8" : {
+      "id" : "vision_style_con##kMav2Re8",
+      "component" : "Union",
+      "metadata" : {
+        "label" : "vision_style_control_union",
+        "x" : 820,
+        "y" : 120,
+        "phase" : 0
+      },
+      "properties" : {
+        "operationType" : "union",
+        "preserveDuplicates" : true,
+        "useMinus" : false,
+        "inputAliases" : [ "vsc_open", "vsc_proprietary" ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "nldLqBbe",
+          "slug" : "vsc_open"
+        }, {
+          "id" : "nN0tyM1u",
+          "slug" : "vsc_proprietary"
+        } ],
+        "outputs" : [ {
+          "id" : "admFDt9k",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "vscp_proprietary##U9rDeaHo" : {
+      "id" : "vscp_proprietary##U9rDeaHo",
+      "component" : "Macro",
+      "metadata" : {
+        "label" : "vscp_proprietary_top_model",
+        "x" : 620,
+        "y" : 220,
+        "phase" : 0
+      },
+      "properties" : {
+        "macroName" : "top_model_timeseries",
+        "parameters" : [ {
+          "name" : "source_relation",
+          "value" : "'vscp_proprietary'"
+        } ],
+        "projectName" : "HackathonApril"
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "zDsGDMg4",
+          "slug" : "vscp_proprietary"
+        } ],
+        "outputs" : [ {
+          "id" : "olPeIaGU",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    }
+  },
+  "connections" : [ {
+    "id" : "conn_vision_style_con##Ziehbmji_IWJeYhDM_vision_style_control_sorted_IWJeYhDM",
+    "source" : "vision_style_con##Ziehbmji",
+    "sourcePort" : "IWJeYhDM",
+    "target" : "vision_style_control_sorted_IWJeYhDM",
+    "targetPort" : "input_port_4",
+    "isWireless" : false
+  }, {
+    "id" : "qo6xaojU",
+    "source" : "vision_style_con##LwEdVo4D",
+    "sourcePort" : "DYDDC7AU",
+    "target" : "vision_style_con##Ziehbmji",
+    "targetPort" : "XSXvdPWf",
+    "isWireless" : false
+  }, {
+    "id" : "cOtiQruj",
+    "source" : "vision_style_con##kMav2Re8",
+    "sourcePort" : "admFDt9k",
+    "target" : "vision_style_con##LwEdVo4D",
+    "targetPort" : "mMyb5M1W",
+    "isWireless" : false
+  }, {
+    "id" : "xJzydZFW",
+    "source" : "vsco_open_top_mo##NaVJNv2w",
+    "sourcePort" : "BqtaKOwd",
+    "target" : "vision_style_con##kMav2Re8",
+    "targetPort" : "nldLqBbe",
+    "isWireless" : false
+  }, {
+    "id" : "sdoNwDP1",
+    "source" : "vscp_proprietary##U9rDeaHo",
+    "sourcePort" : "olPeIaGU",
+    "target" : "vision_style_con##kMav2Re8",
+    "targetPort" : "nN0tyM1u",
+    "isWireless" : false
+  }, {
+    "id" : "Wkx3N45i",
+    "source" : "vsco_open##kHIHGq9j",
+    "sourcePort" : "mkqojIOC",
+    "target" : "vsco_open_top_mo##NaVJNv2w",
+    "targetPort" : "oeOV9pEq",
+    "isWireless" : false
+  }, {
+    "id" : "dB7xt9WR",
+    "source" : "vscp_proprietary##NCiNjU6U",
+    "sourcePort" : "awgKZp7e",
+    "target" : "vscp_proprietary##U9rDeaHo",
+    "targetPort" : "zDsGDMg4",
+    "isWireless" : false
+  }, {
+    "id" : "RjRtrkcy",
+    "source" : "vsco_reformat##eYHGowYz",
+    "sourcePort" : "MxzKTpkX",
+    "target" : "vsco_open##kHIHGq9j",
+    "targetPort" : "ZGLI53JG",
+    "isWireless" : false
+  }, {
+    "id" : "feKr4qbM",
+    "source" : "vscp_reformat##YymJN3lV",
+    "sourcePort" : "JeGb35Ld",
+    "target" : "vscp_proprietary##NCiNjU6U",
+    "targetPort" : "Yc904wgd",
+    "isWireless" : false
+  }, {
+    "id" : "dlZXDXXX2B_to_FKajkIuT8w##gwZ2BDxP",
+    "source" : "kw3DvCDMfV",
+    "sourcePort" : "dlZXDXXX2B",
+    "target" : "vsco_reformat##eYHGowYz",
+    "targetPort" : "LlgSdU7s",
+    "isWireless" : false
+  }, {
+    "id" : "dlZXDXXX2B_to_FKajkIuT8w##pf8j5nig",
+    "source" : "kw3DvCDMfV",
+    "sourcePort" : "dlZXDXXX2B",
+    "target" : "vscp_reformat##YymJN3lV",
+    "targetPort" : "zmxaLUgW",
+    "isWireless" : false
+  } ],
+  "component" : "Model"
+}

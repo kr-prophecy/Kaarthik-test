@@ -1,0 +1,584 @@
+{
+  "id" : "Hack__document_style_control_sorted",
+  "metainfo" : {
+    "label" : "Hack__document_style_control_sorted",
+    "autoLayout" : true,
+    "staleState" : "none",
+    "sourceSuggestions" : {
+      "sources" : [ ]
+    },
+    "graphConfig" : {
+      "entityConfig" : {
+        "materialized" : "ephemeral",
+        "database" : "\"default_mv_kaarthikraja_prophecy_io\"",
+        "schema" : "\"schema\"",
+        "type" : "ModelConfig"
+      }
+    },
+    "version" : 3
+  },
+  "processes" : {
+    "document_style_c##OhEQrhso" : {
+      "id" : "document_style_c##OhEQrhso",
+      "component" : "OrderBy",
+      "metadata" : {
+        "label" : "document_style_control_sorted",
+        "x" : 1220,
+        "y" : 920,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ "O3C6OYRc##timeline_date" ],
+        "orders" : [ {
+          "expression" : {
+            "expression" : "timeline_date"
+          },
+          "sortType" : "asc"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "O3C6OYRc",
+          "slug" : "document_style_control_combined"
+        } ],
+        "outputs" : [ {
+          "id" : "KpVFEX9O",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "dsco_open##ZVuM4j81" : {
+      "id" : "dsco_open##ZVuM4j81",
+      "component" : "Filter",
+      "metadata" : {
+        "label" : "dsco_open",
+        "x" : 420,
+        "y" : 820,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ "MdcXxNZP##is_proprietary" ],
+        "condition" : {
+          "expression" : "is_proprietary = FALSE"
+        }
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "MdcXxNZP",
+          "slug" : "dsco_reformat"
+        } ],
+        "outputs" : [ {
+          "id" : "HS6KWezI",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "dscp_proprietary##ska1G8NO" : {
+      "id" : "dscp_proprietary##ska1G8NO",
+      "component" : "Filter",
+      "metadata" : {
+        "label" : "dscp_proprietary",
+        "x" : 420,
+        "y" : 1020,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ "KJUAmuQ9##is_proprietary" ],
+        "condition" : {
+          "expression" : "is_proprietary = TRUE"
+        }
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "KJUAmuQ9",
+          "slug" : "dscp_reformat"
+        } ],
+        "outputs" : [ {
+          "id" : "JRzzLDLe",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "CT0TtsRL5A" : {
+      "id" : "CT0TtsRL5A",
+      "component" : "Source",
+      "metadata" : {
+        "label" : "document_style_control_seed",
+        "x" : 20,
+        "y" : 920,
+        "phase" : 0
+      },
+      "properties" : {
+        "table" : {
+          "name" : "document_style_control",
+          "sourceType" : "Seed"
+        }
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "r8trRd7qWQ",
+          "slug" : "out0"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "dsco_open_top_mo##CZioNlX1" : {
+      "id" : "dsco_open_top_mo##CZioNlX1",
+      "component" : "Macro",
+      "metadata" : {
+        "label" : "dsco_open_top_model",
+        "x" : 620,
+        "y" : 820,
+        "phase" : 0
+      },
+      "properties" : {
+        "macroName" : "top_model_timeseries",
+        "parameters" : [ {
+          "name" : "source_relation",
+          "value" : "'dsco_open'"
+        } ],
+        "projectName" : "HackathonApril"
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "zqm0RbFo",
+          "slug" : "dsco_open"
+        } ],
+        "outputs" : [ {
+          "id" : "ROi1iIJL",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "document_style_c##PJPkwPLJ" : {
+      "id" : "document_style_c##PJPkwPLJ",
+      "component" : "Union",
+      "metadata" : {
+        "label" : "document_style_control_union",
+        "x" : 820,
+        "y" : 920,
+        "phase" : 0
+      },
+      "properties" : {
+        "operationType" : "union",
+        "preserveDuplicates" : true,
+        "useMinus" : false,
+        "inputAliases" : [ "dsc_open", "dsc_proprietary" ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "GFB41sWR",
+          "slug" : "dsc_open"
+        }, {
+          "id" : "sYMyZTIf",
+          "slug" : "dsc_proprietary"
+        } ],
+        "outputs" : [ {
+          "id" : "adDwO9sf",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "dscp_reformat##i1g9jdqF" : {
+      "id" : "dscp_reformat##i1g9jdqF",
+      "component" : "Reformat",
+      "metadata" : {
+        "label" : "dscp_reformat",
+        "x" : 220,
+        "y" : 1020,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ "gYkyVhL8##model_name", "gYkyVhL8##organization", "gYkyVhL8##license", "gYkyVhL8##rating", "gYkyVhL8##rating_lower", "gYkyVhL8##rating_upper", "gYkyVhL8##variance", "gYkyVhL8##vote_count", "gYkyVhL8##rank", "gYkyVhL8##category", "gYkyVhL8##leaderboard_publish_date" ],
+        "expressions" : [ {
+          "expression" : {
+            "expression" : "model_name"
+          },
+          "_row_id" : "906619383"
+        }, {
+          "expression" : {
+            "expression" : "organization"
+          },
+          "_row_id" : "2022099295"
+        }, {
+          "expression" : {
+            "expression" : "license"
+          },
+          "_row_id" : "1311336900"
+        }, {
+          "expression" : {
+            "expression" : "rating"
+          },
+          "_row_id" : "1427969401"
+        }, {
+          "expression" : {
+            "expression" : "rating_lower"
+          },
+          "_row_id" : "491398327"
+        }, {
+          "expression" : {
+            "expression" : "rating_upper"
+          },
+          "_row_id" : "1558822438"
+        }, {
+          "expression" : {
+            "expression" : "variance"
+          },
+          "_row_id" : "649651651"
+        }, {
+          "expression" : {
+            "expression" : "vote_count"
+          },
+          "_row_id" : "236196896"
+        }, {
+          "expression" : {
+            "expression" : "rank"
+          },
+          "_row_id" : "5914267"
+        }, {
+          "expression" : {
+            "expression" : "category"
+          },
+          "_row_id" : "1580958328"
+        }, {
+          "expression" : {
+            "expression" : "leaderboard_publish_date"
+          },
+          "_row_id" : "1073795500"
+        }, {
+          "expression" : {
+            "expression" : "CASE\n  WHEN license = 'Proprietary'\n    THEN TRUE\n  ELSE FALSE\nEND"
+          },
+          "alias" : "is_proprietary",
+          "_row_id" : "1523078902"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "gYkyVhL8",
+          "slug" : "dscp_seed"
+        } ],
+        "outputs" : [ {
+          "id" : "SewMKvq5",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "dscp_proprietary##BjlBOSAl" : {
+      "id" : "dscp_proprietary##BjlBOSAl",
+      "component" : "Macro",
+      "metadata" : {
+        "label" : "dscp_proprietary_top_model",
+        "x" : 620,
+        "y" : 1020,
+        "phase" : 0
+      },
+      "properties" : {
+        "macroName" : "top_model_timeseries",
+        "parameters" : [ {
+          "name" : "source_relation",
+          "value" : "'dscp_proprietary'"
+        } ],
+        "projectName" : "HackathonApril"
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "uMYhZUId",
+          "slug" : "dscp_proprietary"
+        } ],
+        "outputs" : [ {
+          "id" : "H6kLAmT1",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "document_style_control_sorted_KpVFEX9O" : {
+      "id" : "document_style_control_sorted_KpVFEX9O",
+      "component" : "TargetModel",
+      "metadata" : {
+        "label" : "document_style_control_sorted"
+      },
+      "properties" : {
+        "customQueryDisabled" : true,
+        "customQuery" : false,
+        "incrementalEditorDisabled" : true,
+        "query" : "\nSELECT *\n\nFROM document_style_control_sorted\n\n",
+        "isModel" : true,
+        "incrementalKey" : false,
+        "incremental" : {
+          "expression" : "true"
+        }
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "input_port_10",
+          "slug" : "input_port_10"
+        } ],
+        "outputs" : [ {
+          "id" : "output_port_10",
+          "slug" : "output_port_10"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "dsco_reformat##qi7CzXx5" : {
+      "id" : "dsco_reformat##qi7CzXx5",
+      "component" : "Reformat",
+      "metadata" : {
+        "label" : "dsco_reformat",
+        "x" : 220,
+        "y" : 820,
+        "phase" : 0
+      },
+      "properties" : {
+        "columnsSelector" : [ "AdNuuD3V##model_name", "AdNuuD3V##organization", "AdNuuD3V##license", "AdNuuD3V##rating", "AdNuuD3V##rating_lower", "AdNuuD3V##rating_upper", "AdNuuD3V##variance", "AdNuuD3V##vote_count", "AdNuuD3V##rank", "AdNuuD3V##category", "AdNuuD3V##leaderboard_publish_date" ],
+        "expressions" : [ {
+          "expression" : {
+            "expression" : "model_name"
+          },
+          "_row_id" : "1687174414"
+        }, {
+          "expression" : {
+            "expression" : "organization"
+          },
+          "_row_id" : "1938860549"
+        }, {
+          "expression" : {
+            "expression" : "license"
+          },
+          "_row_id" : "645960173"
+        }, {
+          "expression" : {
+            "expression" : "rating"
+          },
+          "_row_id" : "1587266862"
+        }, {
+          "expression" : {
+            "expression" : "rating_lower"
+          },
+          "_row_id" : "547439585"
+        }, {
+          "expression" : {
+            "expression" : "rating_upper"
+          },
+          "_row_id" : "1557566348"
+        }, {
+          "expression" : {
+            "expression" : "variance"
+          },
+          "_row_id" : "1913038778"
+        }, {
+          "expression" : {
+            "expression" : "vote_count"
+          },
+          "_row_id" : "1195917618"
+        }, {
+          "expression" : {
+            "expression" : "rank"
+          },
+          "_row_id" : "1657441498"
+        }, {
+          "expression" : {
+            "expression" : "category"
+          },
+          "_row_id" : "517613809"
+        }, {
+          "expression" : {
+            "expression" : "leaderboard_publish_date"
+          },
+          "_row_id" : "1080352552"
+        }, {
+          "expression" : {
+            "expression" : "CASE\n  WHEN license = 'Proprietary'\n    THEN TRUE\n  ELSE FALSE\nEND"
+          },
+          "alias" : "is_proprietary",
+          "_row_id" : "1761567519"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "AdNuuD3V",
+          "slug" : "dsco_seed"
+        } ],
+        "outputs" : [ {
+          "id" : "t4OekAXo",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    },
+    "document_style_c##Dr9faFbZ" : {
+      "id" : "document_style_c##Dr9faFbZ",
+      "component" : "Aggregate",
+      "metadata" : {
+        "label" : "document_style_control_combined",
+        "x" : 1020,
+        "y" : 920,
+        "phase" : 0
+      },
+      "properties" : {
+        "aggregate" : [ {
+          "expression" : {
+            "expression" : "timeline_date"
+          },
+          "_row_id" : "1372692153"
+        }, {
+          "expression" : {
+            "expression" : "category"
+          },
+          "_row_id" : "2042956916"
+        }, {
+          "expression" : {
+            "expression" : "MAX(CASE\n  WHEN is_proprietary = FALSE\n    THEN top_rating\nEND)"
+          },
+          "alias" : "open_top_rating",
+          "_row_id" : "1934254926"
+        }, {
+          "expression" : {
+            "expression" : "MAX(CASE\n  WHEN is_proprietary = TRUE\n    THEN top_rating\nEND)"
+          },
+          "alias" : "proprietary_top_rating",
+          "_row_id" : "1691247519"
+        }, {
+          "expression" : {
+            "expression" : "MAX(CASE\n  WHEN is_proprietary = FALSE\n    THEN top_model\nEND)"
+          },
+          "alias" : "open_top_model",
+          "_row_id" : "810876807"
+        }, {
+          "expression" : {
+            "expression" : "MAX(CASE\n  WHEN is_proprietary = TRUE\n    THEN top_model\nEND)"
+          },
+          "alias" : "proprietary_top_model",
+          "_row_id" : "414468735"
+        } ],
+        "allowSelection" : true,
+        "condition" : {
+          "expression" : ""
+        },
+        "activeTab" : "aggregate",
+        "columnsSelector" : [ "WIo5recj##timeline_date", "WIo5recj##category", "WIo5recj##is_proprietary", "WIo5recj##top_rating", "WIo5recj##top_model" ],
+        "groupBy" : [ {
+          "expression" : {
+            "expression" : "timeline_date"
+          },
+          "_row_id" : "203780116"
+        }, {
+          "expression" : {
+            "expression" : "category"
+          },
+          "_row_id" : "1958881099"
+        } ]
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "WIo5recj",
+          "slug" : "document_style_control_union"
+        } ],
+        "outputs" : [ {
+          "id" : "hrKX4UrF",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false,
+        "autoUpdateOnRun" : false
+      }
+    }
+  },
+  "connections" : [ {
+    "id" : "conn_document_style_c##OhEQrhso_KpVFEX9O_document_style_control_sorted_KpVFEX9O",
+    "source" : "document_style_c##OhEQrhso",
+    "sourcePort" : "KpVFEX9O",
+    "target" : "document_style_control_sorted_KpVFEX9O",
+    "targetPort" : "input_port_10",
+    "isWireless" : false
+  }, {
+    "id" : "pU8yEJWS",
+    "source" : "document_style_c##Dr9faFbZ",
+    "sourcePort" : "hrKX4UrF",
+    "target" : "document_style_c##OhEQrhso",
+    "targetPort" : "O3C6OYRc",
+    "isWireless" : false
+  }, {
+    "id" : "rfHsOIsJ",
+    "source" : "document_style_c##PJPkwPLJ",
+    "sourcePort" : "adDwO9sf",
+    "target" : "document_style_c##Dr9faFbZ",
+    "targetPort" : "WIo5recj",
+    "isWireless" : false
+  }, {
+    "id" : "OMM09MFO",
+    "source" : "dsco_open_top_mo##CZioNlX1",
+    "sourcePort" : "ROi1iIJL",
+    "target" : "document_style_c##PJPkwPLJ",
+    "targetPort" : "GFB41sWR",
+    "isWireless" : false
+  }, {
+    "id" : "nzrMbuHD",
+    "source" : "dscp_proprietary##BjlBOSAl",
+    "sourcePort" : "H6kLAmT1",
+    "target" : "document_style_c##PJPkwPLJ",
+    "targetPort" : "sYMyZTIf",
+    "isWireless" : false
+  }, {
+    "id" : "NQ2EDDeG",
+    "source" : "dsco_open##ZVuM4j81",
+    "sourcePort" : "HS6KWezI",
+    "target" : "dsco_open_top_mo##CZioNlX1",
+    "targetPort" : "zqm0RbFo",
+    "isWireless" : false
+  }, {
+    "id" : "OSfFeePC",
+    "source" : "dscp_proprietary##ska1G8NO",
+    "sourcePort" : "JRzzLDLe",
+    "target" : "dscp_proprietary##BjlBOSAl",
+    "targetPort" : "uMYhZUId",
+    "isWireless" : false
+  }, {
+    "id" : "JRcmmZ06",
+    "source" : "dsco_reformat##qi7CzXx5",
+    "sourcePort" : "t4OekAXo",
+    "target" : "dsco_open##ZVuM4j81",
+    "targetPort" : "MdcXxNZP",
+    "isWireless" : false
+  }, {
+    "id" : "Xl6XrikF",
+    "source" : "dscp_reformat##i1g9jdqF",
+    "sourcePort" : "SewMKvq5",
+    "target" : "dscp_proprietary##ska1G8NO",
+    "targetPort" : "KJUAmuQ9",
+    "isWireless" : false
+  }, {
+    "id" : "r8trRd7qWQ_to_com5uJJn0i##M25YEEdr",
+    "source" : "CT0TtsRL5A",
+    "sourcePort" : "r8trRd7qWQ",
+    "target" : "dsco_reformat##qi7CzXx5",
+    "targetPort" : "AdNuuD3V",
+    "isWireless" : false
+  }, {
+    "id" : "r8trRd7qWQ_to_com5uJJn0i##fhF8LXIg",
+    "source" : "CT0TtsRL5A",
+    "sourcePort" : "r8trRd7qWQ",
+    "target" : "dscp_reformat##i1g9jdqF",
+    "targetPort" : "gYkyVhL8",
+    "isWireless" : false
+  } ],
+  "component" : "Model"
+}

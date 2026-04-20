@@ -1,0 +1,1411 @@
+{
+  "id" : "Hack",
+  "metainfo" : {
+    "label" : "Hack",
+    "autoLayout" : false,
+    "version" : 1,
+    "configuration" : {
+      "schema" : {
+        "type" : "record",
+        "fields" : [ ]
+      }
+    },
+    "isTranspiledPipeline" : false,
+    "processesVsModelFiles" : {
+      "image_edit_sorte##L5UWE6lB" : "models/Hack/Hack__image_edit_sorted.sql",
+      "vsco_open##kHIHGq9j" : "models/Hack/Hack__vision_style_control_sorted.sql",
+      "image_to_video_s##geZOMUh2" : "models/Hack/Hack__image_to_video_sorted.sql",
+      "ssco_reformat##JkMbkwAk" : "models/Hack/Hack__search_style_control_sorted.sql",
+      "ttip_reformat##r8GBj39c" : "models/Hack/Hack__text_to_image_sorted.sql",
+      "itvo_reformat##jp1iSlZN" : "models/Hack/Hack__image_to_video_sorted.sql",
+      "vsco_reformat##eYHGowYz" : "models/Hack/Hack__vision_style_control_sorted.sql",
+      "document_style_c##OhEQrhso" : "models/Hack/Hack__document_style_control_sorted.sql",
+      "ttip_proprietary##Cm4dEwyz" : "models/Hack/Hack__text_to_image_sorted.sql",
+      "document_union##eH6QdutP" : "models/Hack/Hack__document_sorted.sql",
+      "vision_union##WblIgdkM" : "models/Hack/Hack__vision_sorted.sql",
+      "txo_open##sGW9XGx5" : "models/Hack/Hack__text_sorted_table.sql",
+      "video_edit_sorted_pvRoHGo1" : "models/Hack/Hack__video_edit_sorted.sql",
+      "wdp_reformat##zxQKLjhO" : "models/Hack/Hack__webdev_sorted.sql",
+      "ttio_open##D2nSfPcP" : "models/Hack/Hack__text_to_image_sorted.sql",
+      "wdo_reformat##iltrFbH4" : "models/Hack/Hack__webdev_sorted.sql",
+      "image_edit_union##uMTsEeu0" : "models/Hack/Hack__image_edit_sorted.sql",
+      "tla_open_daily_f##BJJKNZ4m" : "models/Hack/Hack__text_lag_analysis_order_002.sql",
+      "video_edit_combi##X5XDT5ke" : "models/Hack/Hack__video_edit_sorted.sql",
+      "text_to_image_un##XrnyxQNu" : "models/Hack/Hack__text_to_image_sorted.sql",
+      "dsco_open##ZVuM4j81" : "models/Hack/Hack__document_style_control_sorted.sql",
+      "document_sorted_ZAgqgN2d" : "models/Hack/Hack__document_sorted.sql",
+      "dscp_proprietary##ska1G8NO" : "models/Hack/Hack__document_style_control_sorted.sql",
+      "image_to_video_u##WTNUG59C" : "models/Hack/Hack__image_to_video_sorted.sql",
+      "docp_proprietary##KX0bJsP3" : "models/Hack/Hack__document_sorted.sql",
+      "txp_proprietary##NDWx5iQK" : "models/Hack/Hack__text_sorted_table.sql",
+      "webdev_sorted_caB0pRkq" : "models/Hack/Hack__text_lag_analysis_order_002.sql",
+      "tla_lag_calc_fro##qBZ4DvKK" : "models/Hack/Hack__text_lag_analysis_order_002.sql",
+      "search_sorted##m30s8YJm" : "models/Hack/Hack__search_sorted.sql",
+      "image_to_video_c##XryKuMkP" : "models/Hack/Hack__image_to_video_sorted.sql",
+      "wdo_open_top_mod##mvsOHSDn" : "models/Hack/Hack__webdev_sorted.sql",
+      "search_style_con##sigN7ewC" : "models/Hack/Hack__search_style_control_sorted.sql",
+      "docp_proprietary##hfQW1Ofn" : "models/Hack/Hack__document_sorted.sql",
+      "text_to_video_sorted_C6fY3VVz" : "models/Hack/Hack__text_to_video_sorted.sql",
+      "tla_open_daily_p##kg8LItvG" : "models/Hack/Hack__text_lag_analysis_order_002.sql",
+      "vision_style_control_sorted_IWJeYhDM" : "models/Hack/Hack__vision_style_control_sorted.sql",
+      "vip_proprietary_##jKVUDBjp" : "models/Hack/Hack__vision_sorted.sql",
+      "veo_open_top_mod##Z5dSQ3yw" : "models/Hack/Hack__video_edit_sorted.sql",
+      "text_to_image_sorted_s2S0lgys" : "models/Hack/Hack__text_to_image_sorted.sql",
+      "ttvp_proprietary##WpIxGtKy" : "models/Hack/Hack__text_to_video_sorted.sql",
+      "v5aAAyrAov" : "models/Hack/Hack__video_edit_sorted.sql",
+      "tla_lag_calc_fro##h803ciTl" : "models/Hack/Hack__text_lag_analysis_order_002.sql",
+      "kw3DvCDMfV" : "models/Hack/Hack__vision_style_control_sorted.sql",
+      "itvp_reformat##mGOu0HHJ" : "models/Hack/Hack__image_to_video_sorted.sql",
+      "text_to_video_so##mZSQqLMV" : "models/Hack/Hack__text_to_video_sorted.sql",
+      "tla_prop_daily_p##rd3OfD7s" : "models/Hack/Hack__text_lag_analysis_order_002.sql",
+      "doco_open##LG3Uthf7" : "models/Hack/Hack__document_sorted.sql",
+      "vision_style_con##Ziehbmji" : "models/Hack/Hack__vision_style_control_sorted.sql",
+      "webdev_union##MIiV2lnc" : "models/Hack/Hack__webdev_sorted.sql",
+      "txo_open_top_mod##FmoAHz8H" : "models/Hack/Hack__text_sorted_table.sql",
+      "vision_sorted_GgcWtvMQ" : "models/Hack/Hack__vision_sorted.sql",
+      "CT0TtsRL5A" : "models/Hack/Hack__document_style_control_sorted.sql",
+      "ttvo_open_top_mo##n9DVXG6D" : "models/Hack/Hack__text_to_video_sorted.sql",
+      "itvo_open##kP47D78w" : "models/Hack/Hack__image_to_video_sorted.sql",
+      "ttvp_reformat##BDa6zis8" : "models/Hack/Hack__text_to_video_sorted.sql",
+      "final##tjeHONHk" : "models/Hack/Hack__text_sorted_table.sql",
+      "document_combine##WtmWptxM" : "models/Hack/Hack__document_sorted.sql",
+      "document_sorted##fymNNuYk" : "models/Hack/Hack__document_sorted.sql",
+      "jjAliqqeuC" : "models/Hack/Hack__text_sorted_table.sql",
+      "vscp_proprietary##NCiNjU6U" : "models/Hack/Hack__vision_style_control_sorted.sql",
+      "vip_proprietary##WOU3QqnA" : "models/Hack/Hack__vision_sorted.sql",
+      "text_lag_analysi##HArv8KmB" : "models/Hack/Hack__text_lag_analysis_order_002.sql",
+      "itvp_proprietary##tDIBxWay" : "models/Hack/Hack__image_to_video_sorted.sql",
+      "text_to_image_so##fKqtSFUE" : "models/Hack/Hack__text_to_image_sorted.sql",
+      "dsco_open_top_mo##CZioNlX1" : "models/Hack/Hack__document_style_control_sorted.sql",
+      "document_style_c##PJPkwPLJ" : "models/Hack/Hack__document_style_control_sorted.sql",
+      "vscp_reformat##YymJN3lV" : "models/Hack/Hack__vision_style_control_sorted.sql",
+      "vision_style_con##LwEdVo4D" : "models/Hack/Hack__vision_style_control_sorted.sql",
+      "vision_combined##DtfzDsSy" : "models/Hack/Hack__vision_sorted.sql",
+      "ttip_proprietary##SEExFnDq" : "models/Hack/Hack__text_to_image_sorted.sql",
+      "doco_reformat##bLqyRPNz" : "models/Hack/Hack__document_sorted.sql",
+      "ttio_reformat##ujKH9KfQ" : "models/Hack/Hack__text_to_image_sorted.sql",
+      "mxwWJVO1la" : "models/Hack/Hack__webdev_sorted.sql",
+      "search_proprieta##m3rqYVP4" : "models/Hack/Hack__search_sorted.sql",
+      "tla_open_daily_f##nR7ytebR" : "models/Hack/Hack__text_lag_analysis_order_002.sql",
+      "dscp_reformat##i1g9jdqF" : "models/Hack/Hack__document_style_control_sorted.sql",
+      "vep_proprietary##DqTJBPdu" : "models/Hack/Hack__video_edit_sorted.sql",
+      "dscp_proprietary##BjlBOSAl" : "models/Hack/Hack__document_style_control_sorted.sql",
+      "search_style_con##yBdehLqX" : "models/Hack/Hack__search_style_control_sorted.sql",
+      "txo_reformat##KUuG16TJ" : "models/Hack/Hack__text_sorted_table.sql",
+      "image_to_video_sorted_KP26RjJ2" : "models/Hack/Hack__image_to_video_sorted.sql",
+      "hTtQxOvmEn" : "models/Hack/Hack__text_sorted_table.sql",
+      "text_combined##zzHq3TF6" : "models/Hack/Hack__text_sorted_table.sql",
+      "g5aIVZ4uZi" : "models/Hack/Hack__search_sorted.sql",
+      "ieo_open##fZI5rvSB" : "models/Hack/Hack__image_edit_sorted.sql",
+      "video_edit_sorte##CB78qCFi" : "models/Hack/Hack__video_edit_sorted.sql",
+      "search_style_con##sBnBr6oo" : "models/Hack/Hack__search_style_control_sorted.sql",
+      "vep_proprietary_##SLsgr29s" : "models/Hack/Hack__video_edit_sorted.sql",
+      "vep_reformat##Aap8rwcC" : "models/Hack/Hack__video_edit_sorted.sql",
+      "vsco_open_top_mo##NaVJNv2w" : "models/Hack/Hack__vision_style_control_sorted.sql",
+      "ieo_reformat##EzOZDRQ4" : "models/Hack/Hack__image_edit_sorted.sql",
+      "sscp_reformat##CAaJ4EYI" : "models/Hack/Hack__search_style_control_sorted.sql",
+      "webdev_sorted##WALtGMFy" : "models/Hack/Hack__webdev_sorted.sql",
+      "vio_open_top_mod##OZG2bAFj" : "models/Hack/Hack__vision_sorted.sql",
+      "4d6VHPl0rf" : "models/Hack/Hack__image_edit_sorted.sql",
+      "sscp_proprietary##GcXjrqJN" : "models/Hack/Hack__search_style_control_sorted.sql",
+      "image_edit_sorted_RWZ26R0Q" : "models/Hack/Hack__image_edit_sorted.sql",
+      "ssco_open##xu8ObBn0" : "models/Hack/Hack__search_style_control_sorted.sql",
+      "vio_reformat##fjXoPd2Y" : "models/Hack/Hack__vision_sorted.sql",
+      "sro_search_refor##JBhTEMVc" : "models/Hack/Hack__search_sorted.sql",
+      "tla_lag_calc_gro##ihH5n435" : "models/Hack/Hack__text_lag_analysis_order_002.sql",
+      "sro_search_open##DHL84cX0" : "models/Hack/Hack__search_sorted.sql",
+      "iep_proprietary##pebBE3gu" : "models/Hack/Hack__image_edit_sorted.sql",
+      "LmW2svabIz" : "models/Hack/Hack__text_to_image_sorted.sql",
+      "text_to_video_co##tOXTyA3n" : "models/Hack/Hack__text_to_video_sorted.sql",
+      "webdev_combined##mx7Vfg4d" : "models/Hack/Hack__webdev_sorted.sql",
+      "search_union##YZ6nMjDO" : "models/Hack/Hack__search_sorted.sql",
+      "vision_sorted##HzeAZGMI" : "models/Hack/Hack__vision_sorted.sql",
+      "wdp_proprietary_##fRS9oNAc" : "models/Hack/Hack__webdev_sorted.sql",
+      "wdp_proprietary##OYSZshh1" : "models/Hack/Hack__webdev_sorted.sql",
+      "iep_reformat##M0DKzSrZ" : "models/Hack/Hack__image_edit_sorted.sql",
+      "text_lag_analysi##GGOfgtv5" : "models/Hack/Hack__text_lag_analysis_order_002.sql",
+      "vio_open##EiPrSTwh" : "models/Hack/Hack__vision_sorted.sql",
+      "tla_prop_daily_f##Jb0jFW0Z" : "models/Hack/Hack__text_lag_analysis_order_002.sql",
+      "veo_open##xu2DH7Pm" : "models/Hack/Hack__video_edit_sorted.sql",
+      "text_lag_analysis_order_002_TiMCxURL" : "models/Hack/Hack__text_lag_analysis_order_002.sql",
+      "ieo_open_top_mod##aJmTpQdE" : "models/Hack/Hack__image_edit_sorted.sql",
+      "tla_prop_daily_f##jwyzsTXu" : "models/Hack/Hack__text_lag_analysis_order_002.sql",
+      "vip_reformat##FQEIVzwf" : "models/Hack/Hack__vision_sorted.sql",
+      "ssco_open_top_mo##Qx0e30eB" : "models/Hack/Hack__search_style_control_sorted.sql",
+      "txp_reformat##UvJnHKGy" : "models/Hack/Hack__text_sorted_table.sql",
+      "srp_search_propr##cMqzr8RC" : "models/Hack/Hack__search_sorted.sql",
+      "search_open_top_##UMoDIZXN" : "models/Hack/Hack__search_sorted.sql",
+      "itvp_proprietary##r1RgajC6" : "models/Hack/Hack__image_to_video_sorted.sql",
+      "text_union##NMd9e9VJ" : "models/Hack/Hack__text_sorted_table.sql",
+      "zcG5EO1HUP" : "models/Hack/Hack__text_to_video_sorted.sql",
+      "video_edit_union##CgMvm2K9" : "models/Hack/Hack__video_edit_sorted.sql",
+      "sscp_proprietary##H0TrtgUy" : "models/Hack/Hack__search_style_control_sorted.sql",
+      "search_sorted_KVQnjhpQ" : "models/Hack/Hack__search_sorted.sql",
+      "itvo_open_top_mo##JszQzZwA" : "models/Hack/Hack__image_to_video_sorted.sql",
+      "text_to_video_un##DOzonzg0" : "models/Hack/Hack__text_to_video_sorted.sql",
+      "docp_reformat##SFtcspXq" : "models/Hack/Hack__document_sorted.sql",
+      "srp_search_refor##Z3SDjv6c" : "models/Hack/Hack__search_sorted.sql",
+      "image_edit_combi##RtHOc9SC" : "models/Hack/Hack__image_edit_sorted.sql",
+      "document_style_control_sorted_KpVFEX9O" : "models/Hack/Hack__document_style_control_sorted.sql",
+      "AYttRwBzqT" : "models/Hack/Hack__search_style_control_sorted.sql",
+      "vision_style_con##kMav2Re8" : "models/Hack/Hack__vision_style_control_sorted.sql",
+      "iPp69EfgXk" : "models/Hack/Hack__document_sorted.sql",
+      "wdo_open##Q731yive" : "models/Hack/Hack__webdev_sorted.sql",
+      "veo_reformat##UpEfhGTL" : "models/Hack/Hack__video_edit_sorted.sql",
+      "xcyA5E498E" : "models/Hack/Hack__image_to_video_sorted.sql",
+      "text_lag_analysi##eOEpFh35" : "models/Hack/Hack__text_lag_analysis_order_002.sql",
+      "ttvo_open##FVwnJf9j" : "models/Hack/Hack__text_to_video_sorted.sql",
+      "search_combined##JKmTFMzL" : "models/Hack/Hack__search_sorted.sql",
+      "eiWRFxxaIn" : "models/Hack/Hack__vision_sorted.sql",
+      "ttvo_reformat##GwBxcars" : "models/Hack/Hack__text_to_video_sorted.sql",
+      "search_style_control_sorted_KdNUFq31" : "models/Hack/Hack__search_style_control_sorted.sql",
+      "dsco_reformat##qi7CzXx5" : "models/Hack/Hack__document_style_control_sorted.sql",
+      "iep_proprietary_##m3L5epxz" : "models/Hack/Hack__image_edit_sorted.sql",
+      "document_style_c##Dr9faFbZ" : "models/Hack/Hack__document_style_control_sorted.sql",
+      "text_sorted_sour##KsdH82g2" : "models/Hack/Hack__text_lag_analysis_order_002.sql",
+      "vscp_proprietary##U9rDeaHo" : "models/Hack/Hack__vision_style_control_sorted.sql",
+      "ttio_open_top_mo##iFHndT48" : "models/Hack/Hack__text_to_image_sorted.sql",
+      "ttvp_proprietary##FOPZJwhO" : "models/Hack/Hack__text_to_video_sorted.sql",
+      "doco_open_top_mo##cR1lNtYi" : "models/Hack/Hack__document_sorted.sql",
+      "text_to_image_co##dql20Lv8" : "models/Hack/Hack__text_to_image_sorted.sql",
+      "txp_proprietary_##wueBGQ1L" : "models/Hack/Hack__text_sorted_table.sql"
+    }
+  },
+  "processes" : {
+    "image_edit_sorte##L5UWE6lB" : {
+      "id" : "image_edit_sorte##L5UWE6lB",
+      "component" : "Model",
+      "metadata" : {
+        "label" : "Hack__image_edit_sorted",
+        "phase" : 0
+      },
+      "properties" : {
+        "modelName" : "Hack__image_edit_sorted"
+      },
+      "visualMetaInfo" : {
+        "lastNodeProcessIds" : [ "image_edit_sorted_RWZ26R0Q" ],
+        "skipIfZeroRows" : false,
+        "visualProcessIds" : [ "image_edit_sorted_RWZ26R0Q", "image_edit_sorte##L5UWE6lB", "image_edit_combi##RtHOc9SC", "image_edit_union##uMTsEeu0", "ieo_open_top_mod##aJmTpQdE", "iep_proprietary_##m3L5epxz", "ieo_open##fZI5rvSB", "iep_proprietary##pebBE3gu", "ieo_reformat##EzOZDRQ4", "4d6VHPl0rf", "iep_reformat##M0DKzSrZ", "4d6VHPl0rf" ],
+        "type" : "ephemeral",
+        "isTemporaryTable" : true
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "syj3KYDj",
+          "slug" : "in_0"
+        }, {
+          "id" : "tOKUJeZO",
+          "slug" : "in_1"
+        } ],
+        "outputs" : [ {
+          "id" : "RWZ26R0Q",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "ifmPqi5q7N" : {
+      "id" : "ifmPqi5q7N",
+      "component" : "Visualize",
+      "metadata" : {
+        "label" : "search_style_control_scores",
+        "x" : 1420,
+        "y" : 4520,
+        "phase" : 0
+      },
+      "properties" : { },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "4kQ8rrc0ab",
+          "slug" : "in0"
+        } ],
+        "outputs" : [ ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "image_to_video_s##geZOMUh2" : {
+      "id" : "image_to_video_s##geZOMUh2",
+      "component" : "Model",
+      "metadata" : {
+        "label" : "Hack__image_to_video_sorted",
+        "phase" : 0
+      },
+      "properties" : {
+        "modelName" : "Hack__image_to_video_sorted"
+      },
+      "visualMetaInfo" : {
+        "lastNodeProcessIds" : [ "image_to_video_sorted_KP26RjJ2" ],
+        "skipIfZeroRows" : false,
+        "visualProcessIds" : [ "image_to_video_sorted_KP26RjJ2", "image_to_video_s##geZOMUh2", "image_to_video_c##XryKuMkP", "image_to_video_u##WTNUG59C", "itvo_open_top_mo##JszQzZwA", "itvp_proprietary##tDIBxWay", "itvo_open##kP47D78w", "itvp_proprietary##r1RgajC6", "itvo_reformat##jp1iSlZN", "xcyA5E498E", "itvp_reformat##mGOu0HHJ", "xcyA5E498E" ],
+        "type" : "ephemeral",
+        "isTemporaryTable" : true
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "fziSRetC",
+          "slug" : "in_0"
+        }, {
+          "id" : "jU6tSnyP",
+          "slug" : "in_1"
+        } ],
+        "outputs" : [ {
+          "id" : "KP26RjJ2",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "document_style_c##OhEQrhso" : {
+      "id" : "document_style_c##OhEQrhso",
+      "component" : "Model",
+      "metadata" : {
+        "label" : "Hack__document_style_control_sorted",
+        "phase" : 0
+      },
+      "properties" : {
+        "modelName" : "Hack__document_style_control_sorted"
+      },
+      "visualMetaInfo" : {
+        "lastNodeProcessIds" : [ "document_style_control_sorted_KpVFEX9O" ],
+        "skipIfZeroRows" : false,
+        "visualProcessIds" : [ "document_style_control_sorted_KpVFEX9O", "document_style_c##OhEQrhso", "document_style_c##Dr9faFbZ", "document_style_c##PJPkwPLJ", "dsco_open_top_mo##CZioNlX1", "dscp_proprietary##BjlBOSAl", "dsco_open##ZVuM4j81", "dscp_proprietary##ska1G8NO", "dsco_reformat##qi7CzXx5", "CT0TtsRL5A", "dscp_reformat##i1g9jdqF", "CT0TtsRL5A" ],
+        "type" : "ephemeral",
+        "isTemporaryTable" : true
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "AdNuuD3V",
+          "slug" : "in_0"
+        }, {
+          "id" : "gYkyVhL8",
+          "slug" : "in_1"
+        } ],
+        "outputs" : [ {
+          "id" : "KpVFEX9O",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "5vepkqTLDS" : {
+      "id" : "5vepkqTLDS",
+      "component" : "Visualize",
+      "metadata" : {
+        "label" : "text_lag_chart",
+        "x" : 3640,
+        "y" : 3100,
+        "phase" : 0
+      },
+      "properties" : { },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "bbiEyvjaMV",
+          "slug" : "in0"
+        } ],
+        "outputs" : [ ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "kcPu4LppWN" : {
+      "id" : "kcPu4LppWN",
+      "component" : "Visualize",
+      "metadata" : {
+        "label" : "vision_style_control_scores",
+        "x" : 1420,
+        "y" : 120,
+        "phase" : 0
+      },
+      "properties" : { },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "IoUHUq074U",
+          "slug" : "in0"
+        } ],
+        "outputs" : [ ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "aLWCgJ0vR9" : {
+      "id" : "aLWCgJ0vR9",
+      "component" : "Visualize",
+      "metadata" : {
+        "label" : "text_scores",
+        "x" : 1580,
+        "y" : 5480,
+        "phase" : 0
+      },
+      "properties" : { },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "C5fbikxYH5",
+          "slug" : "in0"
+        } ],
+        "outputs" : [ ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "VKVKHo0hzn" : {
+      "id" : "VKVKHo0hzn",
+      "component" : "Visualize",
+      "metadata" : {
+        "label" : "vision_scores",
+        "x" : 1420,
+        "y" : 3720,
+        "phase" : 0
+      },
+      "properties" : { },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "Kg8cxmfPfx",
+          "slug" : "in0"
+        } ],
+        "outputs" : [ ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "69XvP1FNsB" : {
+      "id" : "69XvP1FNsB",
+      "component" : "Visualize",
+      "metadata" : {
+        "label" : "text_to_image_scores",
+        "x" : 1420,
+        "y" : 1320,
+        "phase" : 0
+      },
+      "properties" : { },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "aOLTF3y6lp",
+          "slug" : "in0"
+        } ],
+        "outputs" : [ ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "search_sorted##m30s8YJm" : {
+      "id" : "search_sorted##m30s8YJm",
+      "component" : "Model",
+      "metadata" : {
+        "label" : "Hack__search_sorted",
+        "phase" : 0
+      },
+      "properties" : {
+        "modelName" : "Hack__search_sorted"
+      },
+      "visualMetaInfo" : {
+        "lastNodeProcessIds" : [ "search_sorted_KVQnjhpQ" ],
+        "skipIfZeroRows" : false,
+        "visualProcessIds" : [ "search_sorted_KVQnjhpQ", "search_sorted##m30s8YJm", "search_combined##JKmTFMzL", "search_union##YZ6nMjDO", "search_open_top_##UMoDIZXN", "search_proprieta##m3rqYVP4", "sro_search_open##DHL84cX0", "srp_search_propr##cMqzr8RC", "sro_search_refor##JBhTEMVc", "g5aIVZ4uZi", "srp_search_refor##Z3SDjv6c", "g5aIVZ4uZi" ],
+        "type" : "ephemeral",
+        "isTemporaryTable" : true
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "RqpQfHPf",
+          "slug" : "in_0"
+        }, {
+          "id" : "OwM0bz19",
+          "slug" : "in_1"
+        } ],
+        "outputs" : [ {
+          "id" : "KVQnjhpQ",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "v5aAAyrAov" : {
+      "id" : "v5aAAyrAov",
+      "component" : "Dataset",
+      "metadata" : {
+        "label" : "video_edit_seed",
+        "x" : 20,
+        "y" : 3320,
+        "phase" : 0
+      },
+      "properties" : {
+        "table" : {
+          "name" : "video_edit",
+          "sourceType" : "Seed"
+        }
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "IZHvaTSC94",
+          "slug" : "out0"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "kw3DvCDMfV" : {
+      "id" : "kw3DvCDMfV",
+      "component" : "Dataset",
+      "metadata" : {
+        "label" : "vision_style_control_seed",
+        "x" : 20,
+        "y" : 120,
+        "phase" : 0
+      },
+      "properties" : {
+        "table" : {
+          "name" : "vision_style_control",
+          "sourceType" : "Seed"
+        }
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "dlZXDXXX2B",
+          "slug" : "out0"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "text_to_video_so##mZSQqLMV" : {
+      "id" : "text_to_video_so##mZSQqLMV",
+      "component" : "Model",
+      "metadata" : {
+        "label" : "Hack__text_to_video_sorted",
+        "phase" : 0
+      },
+      "properties" : {
+        "modelName" : "Hack__text_to_video_sorted"
+      },
+      "visualMetaInfo" : {
+        "lastNodeProcessIds" : [ "text_to_video_sorted_C6fY3VVz" ],
+        "skipIfZeroRows" : false,
+        "visualProcessIds" : [ "text_to_video_sorted_C6fY3VVz", "text_to_video_so##mZSQqLMV", "text_to_video_co##tOXTyA3n", "text_to_video_un##DOzonzg0", "ttvo_open_top_mo##n9DVXG6D", "ttvp_proprietary##FOPZJwhO", "ttvo_open##FVwnJf9j", "ttvp_proprietary##WpIxGtKy", "ttvo_reformat##GwBxcars", "zcG5EO1HUP", "ttvp_reformat##BDa6zis8", "zcG5EO1HUP" ],
+        "type" : "ephemeral",
+        "isTemporaryTable" : true
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "udk6YsFC",
+          "slug" : "in_0"
+        }, {
+          "id" : "jE5AqIJ7",
+          "slug" : "in_1"
+        } ],
+        "outputs" : [ {
+          "id" : "C6fY3VVz",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "vision_style_con##Ziehbmji" : {
+      "id" : "vision_style_con##Ziehbmji",
+      "component" : "Model",
+      "metadata" : {
+        "label" : "Hack__vision_style_control_sorted",
+        "phase" : 0
+      },
+      "properties" : {
+        "modelName" : "Hack__vision_style_control_sorted"
+      },
+      "visualMetaInfo" : {
+        "lastNodeProcessIds" : [ "vision_style_control_sorted_IWJeYhDM" ],
+        "skipIfZeroRows" : false,
+        "visualProcessIds" : [ "vision_style_control_sorted_IWJeYhDM", "vision_style_con##Ziehbmji", "vision_style_con##LwEdVo4D", "vision_style_con##kMav2Re8", "vsco_open_top_mo##NaVJNv2w", "vscp_proprietary##U9rDeaHo", "vsco_open##kHIHGq9j", "vscp_proprietary##NCiNjU6U", "vsco_reformat##eYHGowYz", "kw3DvCDMfV", "vscp_reformat##YymJN3lV", "kw3DvCDMfV" ],
+        "type" : "ephemeral",
+        "isTemporaryTable" : true
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "LlgSdU7s",
+          "slug" : "in_0"
+        }, {
+          "id" : "zmxaLUgW",
+          "slug" : "in_1"
+        } ],
+        "outputs" : [ {
+          "id" : "IWJeYhDM",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "CT0TtsRL5A" : {
+      "id" : "CT0TtsRL5A",
+      "component" : "Dataset",
+      "metadata" : {
+        "label" : "document_style_control_seed",
+        "x" : 20,
+        "y" : 920,
+        "phase" : 0
+      },
+      "properties" : {
+        "table" : {
+          "name" : "document_style_control",
+          "sourceType" : "Seed"
+        }
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "r8trRd7qWQ",
+          "slug" : "out0"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "document_sorted##fymNNuYk" : {
+      "id" : "document_sorted##fymNNuYk",
+      "component" : "Model",
+      "metadata" : {
+        "label" : "Hack__document_sorted",
+        "phase" : 0
+      },
+      "properties" : {
+        "modelName" : "Hack__document_sorted"
+      },
+      "visualMetaInfo" : {
+        "lastNodeProcessIds" : [ "document_sorted_ZAgqgN2d" ],
+        "skipIfZeroRows" : false,
+        "visualProcessIds" : [ "document_sorted_ZAgqgN2d", "document_sorted##fymNNuYk", "document_combine##WtmWptxM", "document_union##eH6QdutP", "doco_open_top_mo##cR1lNtYi", "docp_proprietary##hfQW1Ofn", "doco_open##LG3Uthf7", "docp_proprietary##KX0bJsP3", "doco_reformat##bLqyRPNz", "iPp69EfgXk", "docp_reformat##SFtcspXq", "iPp69EfgXk" ],
+        "type" : "ephemeral",
+        "isTemporaryTable" : true
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "MgpqiwkO",
+          "slug" : "in_0"
+        }, {
+          "id" : "xyU9XCFS",
+          "slug" : "in_1"
+        } ],
+        "outputs" : [ {
+          "id" : "ZAgqgN2d",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "jjAliqqeuC" : {
+      "id" : "jjAliqqeuC",
+      "component" : "Model",
+      "metadata" : {
+        "label" : "Hack__text_sorted_table",
+        "phase" : 0
+      },
+      "properties" : {
+        "modelName" : "Hack__text_sorted_table"
+      },
+      "visualMetaInfo" : {
+        "lastNodeProcessIds" : [ "jjAliqqeuC" ],
+        "skipIfZeroRows" : false,
+        "visualProcessIds" : [ "jjAliqqeuC", "final##tjeHONHk", "text_combined##zzHq3TF6", "text_union##NMd9e9VJ", "txo_open_top_mod##FmoAHz8H", "txp_proprietary_##wueBGQ1L", "txo_open##sGW9XGx5", "txp_proprietary##NDWx5iQK", "txo_reformat##KUuG16TJ", "hTtQxOvmEn", "txp_reformat##UvJnHKGy", "hTtQxOvmEn" ],
+        "type" : "table",
+        "isTemporaryTable" : false
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "sRfRD8Wy",
+          "slug" : "in_0"
+        }, {
+          "id" : "PvAmITDL",
+          "slug" : "in_1"
+        } ],
+        "outputs" : [ {
+          "id" : "nZrWtWVZ",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "text_to_image_so##fKqtSFUE" : {
+      "id" : "text_to_image_so##fKqtSFUE",
+      "component" : "Model",
+      "metadata" : {
+        "label" : "Hack__text_to_image_sorted",
+        "phase" : 0
+      },
+      "properties" : {
+        "modelName" : "Hack__text_to_image_sorted"
+      },
+      "visualMetaInfo" : {
+        "lastNodeProcessIds" : [ "text_to_image_sorted_s2S0lgys" ],
+        "skipIfZeroRows" : false,
+        "visualProcessIds" : [ "text_to_image_sorted_s2S0lgys", "text_to_image_so##fKqtSFUE", "text_to_image_co##dql20Lv8", "text_to_image_un##XrnyxQNu", "ttio_open_top_mo##iFHndT48", "ttip_proprietary##SEExFnDq", "ttio_open##D2nSfPcP", "ttip_proprietary##Cm4dEwyz", "ttio_reformat##ujKH9KfQ", "LmW2svabIz", "ttip_reformat##r8GBj39c", "LmW2svabIz" ],
+        "type" : "ephemeral",
+        "isTemporaryTable" : true
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "v543DlNN",
+          "slug" : "in_0"
+        }, {
+          "id" : "xsgSlCoX",
+          "slug" : "in_1"
+        } ],
+        "outputs" : [ {
+          "id" : "s2S0lgys",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "v1kwsNONET" : {
+      "id" : "v1kwsNONET",
+      "component" : "Visualize",
+      "metadata" : {
+        "label" : "document_style_control_scores",
+        "x" : 1420,
+        "y" : 920,
+        "phase" : 0
+      },
+      "properties" : { },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "V93A2PEhVm",
+          "slug" : "in0"
+        } ],
+        "outputs" : [ ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "mxwWJVO1la" : {
+      "id" : "mxwWJVO1la",
+      "component" : "Dataset",
+      "metadata" : {
+        "label" : "webdev_seed",
+        "x" : 20,
+        "y" : 2520,
+        "phase" : 0
+      },
+      "properties" : {
+        "table" : {
+          "name" : "webdev",
+          "sourceType" : "Seed"
+        }
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "66DVMW8gyQ",
+          "slug" : "out0"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "1wwAUIguNf" : {
+      "id" : "1wwAUIguNf",
+      "component" : "Visualize",
+      "metadata" : {
+        "label" : "document_scores",
+        "x" : 1420,
+        "y" : 1720,
+        "phase" : 0
+      },
+      "properties" : { },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "4hH5LTzWx9",
+          "slug" : "in0"
+        } ],
+        "outputs" : [ ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "g5aIVZ4uZi" : {
+      "id" : "g5aIVZ4uZi",
+      "component" : "Dataset",
+      "metadata" : {
+        "label" : "search_seed",
+        "x" : 20,
+        "y" : 4120,
+        "phase" : 0
+      },
+      "properties" : {
+        "table" : {
+          "name" : "search",
+          "sourceType" : "Seed"
+        }
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "D8h51I8Of8",
+          "slug" : "out0"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "video_edit_sorte##CB78qCFi" : {
+      "id" : "video_edit_sorte##CB78qCFi",
+      "component" : "Model",
+      "metadata" : {
+        "label" : "Hack__video_edit_sorted",
+        "phase" : 0
+      },
+      "properties" : {
+        "modelName" : "Hack__video_edit_sorted"
+      },
+      "visualMetaInfo" : {
+        "lastNodeProcessIds" : [ "video_edit_sorted_pvRoHGo1" ],
+        "skipIfZeroRows" : false,
+        "visualProcessIds" : [ "video_edit_sorted_pvRoHGo1", "video_edit_sorte##CB78qCFi", "video_edit_combi##X5XDT5ke", "video_edit_union##CgMvm2K9", "veo_open_top_mod##Z5dSQ3yw", "vep_proprietary_##SLsgr29s", "veo_open##xu2DH7Pm", "vep_proprietary##DqTJBPdu", "veo_reformat##UpEfhGTL", "v5aAAyrAov", "vep_reformat##Aap8rwcC", "v5aAAyrAov" ],
+        "type" : "ephemeral",
+        "isTemporaryTable" : true
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "Pxv79MRE",
+          "slug" : "in_0"
+        }, {
+          "id" : "JKL4LXWe",
+          "slug" : "in_1"
+        } ],
+        "outputs" : [ {
+          "id" : "pvRoHGo1",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "LcwMpdrZSC" : {
+      "id" : "LcwMpdrZSC",
+      "component" : "Visualize",
+      "metadata" : {
+        "label" : "image_edit_scores",
+        "x" : 1420,
+        "y" : 520,
+        "phase" : 0
+      },
+      "properties" : { },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "O9ZaSfPB8N",
+          "slug" : "in0"
+        } ],
+        "outputs" : [ ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "search_style_con##sBnBr6oo" : {
+      "id" : "search_style_con##sBnBr6oo",
+      "component" : "Model",
+      "metadata" : {
+        "label" : "Hack__search_style_control_sorted",
+        "phase" : 0
+      },
+      "properties" : {
+        "modelName" : "Hack__search_style_control_sorted"
+      },
+      "visualMetaInfo" : {
+        "lastNodeProcessIds" : [ "search_style_control_sorted_KdNUFq31" ],
+        "skipIfZeroRows" : false,
+        "visualProcessIds" : [ "search_style_control_sorted_KdNUFq31", "search_style_con##sBnBr6oo", "search_style_con##sigN7ewC", "search_style_con##yBdehLqX", "ssco_open_top_mo##Qx0e30eB", "sscp_proprietary##GcXjrqJN", "ssco_open##xu8ObBn0", "sscp_proprietary##H0TrtgUy", "ssco_reformat##JkMbkwAk", "AYttRwBzqT", "sscp_reformat##CAaJ4EYI", "AYttRwBzqT" ],
+        "type" : "ephemeral",
+        "isTemporaryTable" : true
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "zzL9nQav",
+          "slug" : "in_0"
+        }, {
+          "id" : "Asdzf4Kn",
+          "slug" : "in_1"
+        } ],
+        "outputs" : [ {
+          "id" : "KdNUFq31",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "SXAS9CLBEg" : {
+      "id" : "SXAS9CLBEg",
+      "component" : "Visualize",
+      "metadata" : {
+        "label" : "search_scores",
+        "x" : 1420,
+        "y" : 4120,
+        "phase" : 0
+      },
+      "properties" : { },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "ECbX33G8tJ",
+          "slug" : "in0"
+        } ],
+        "outputs" : [ ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "webdev_sorted##WALtGMFy" : {
+      "id" : "webdev_sorted##WALtGMFy",
+      "component" : "Model",
+      "metadata" : {
+        "label" : "Hack__webdev_sorted",
+        "phase" : 0
+      },
+      "properties" : {
+        "modelName" : "Hack__webdev_sorted"
+      },
+      "visualMetaInfo" : {
+        "lastNodeProcessIds" : [ "webdev_sorted_caB0pRkq" ],
+        "skipIfZeroRows" : false,
+        "visualProcessIds" : [ "webdev_sorted_caB0pRkq", "webdev_sorted##WALtGMFy", "webdev_combined##mx7Vfg4d", "webdev_union##MIiV2lnc", "wdo_open_top_mod##mvsOHSDn", "wdp_proprietary_##fRS9oNAc", "wdo_open##Q731yive", "wdp_proprietary##OYSZshh1", "wdo_reformat##iltrFbH4", "mxwWJVO1la", "wdp_reformat##zxQKLjhO", "mxwWJVO1la" ],
+        "type" : "ephemeral",
+        "isTemporaryTable" : true
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "Gaij9GWq",
+          "slug" : "in_0"
+        }, {
+          "id" : "I0AE99eW",
+          "slug" : "in_1"
+        } ],
+        "outputs" : [ {
+          "id" : "caB0pRkq",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "4d6VHPl0rf" : {
+      "id" : "4d6VHPl0rf",
+      "component" : "Dataset",
+      "metadata" : {
+        "label" : "image_edit_seed",
+        "x" : 20,
+        "y" : 520,
+        "phase" : 0
+      },
+      "properties" : {
+        "table" : {
+          "name" : "image_edit",
+          "sourceType" : "Seed"
+        }
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "T17j2dy9TV",
+          "slug" : "out0"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "yg5wJI8AJX" : {
+      "id" : "yg5wJI8AJX",
+      "component" : "Visualize",
+      "metadata" : {
+        "label" : "image_to_video_scores",
+        "x" : 1420,
+        "y" : 2920,
+        "phase" : 0
+      },
+      "properties" : { },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "oWs8f3NA19",
+          "slug" : "in0"
+        } ],
+        "outputs" : [ ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "LmW2svabIz" : {
+      "id" : "LmW2svabIz",
+      "component" : "Dataset",
+      "metadata" : {
+        "label" : "text_to_image_seed",
+        "x" : 20,
+        "y" : 1320,
+        "phase" : 0
+      },
+      "properties" : {
+        "table" : {
+          "name" : "text_to_image",
+          "sourceType" : "Seed"
+        }
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "21tPeoXHon",
+          "slug" : "out0"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "vision_sorted##HzeAZGMI" : {
+      "id" : "vision_sorted##HzeAZGMI",
+      "component" : "Model",
+      "metadata" : {
+        "label" : "Hack__vision_sorted",
+        "phase" : 0
+      },
+      "properties" : {
+        "modelName" : "Hack__vision_sorted"
+      },
+      "visualMetaInfo" : {
+        "lastNodeProcessIds" : [ "vision_sorted_GgcWtvMQ" ],
+        "skipIfZeroRows" : false,
+        "visualProcessIds" : [ "vision_sorted_GgcWtvMQ", "vision_sorted##HzeAZGMI", "vision_combined##DtfzDsSy", "vision_union##WblIgdkM", "vio_open_top_mod##OZG2bAFj", "vip_proprietary_##jKVUDBjp", "vio_open##EiPrSTwh", "vip_proprietary##WOU3QqnA", "vio_reformat##fjXoPd2Y", "eiWRFxxaIn", "vip_reformat##FQEIVzwf", "eiWRFxxaIn" ],
+        "type" : "ephemeral",
+        "isTemporaryTable" : true
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "da21sADe",
+          "slug" : "in_0"
+        }, {
+          "id" : "FNZPsvtX",
+          "slug" : "in_1"
+        } ],
+        "outputs" : [ {
+          "id" : "GgcWtvMQ",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "HIYTR7GoTg" : {
+      "id" : "HIYTR7GoTg",
+      "component" : "Visualize",
+      "metadata" : {
+        "label" : "video_edit_scores",
+        "x" : 1420,
+        "y" : 3320,
+        "phase" : 0
+      },
+      "properties" : { },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "tGgwON0q02",
+          "slug" : "in0"
+        } ],
+        "outputs" : [ ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "m4mZtp4r12" : {
+      "id" : "m4mZtp4r12",
+      "component" : "Visualize",
+      "metadata" : {
+        "label" : "webdev_scores",
+        "x" : 1420,
+        "y" : 2520,
+        "phase" : 0
+      },
+      "properties" : { },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "VmpAgyxJE7",
+          "slug" : "in0"
+        } ],
+        "outputs" : [ ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "zcG5EO1HUP" : {
+      "id" : "zcG5EO1HUP",
+      "component" : "Dataset",
+      "metadata" : {
+        "label" : "text_to_video_seed",
+        "x" : 20,
+        "y" : 2120,
+        "phase" : 0
+      },
+      "properties" : {
+        "table" : {
+          "name" : "text_to_video",
+          "sourceType" : "Seed"
+        }
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "NVMgrzFlYj",
+          "slug" : "out0"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "AYttRwBzqT" : {
+      "id" : "AYttRwBzqT",
+      "component" : "Dataset",
+      "metadata" : {
+        "label" : "search_style_control_seed",
+        "x" : 20,
+        "y" : 4520,
+        "phase" : 0
+      },
+      "properties" : {
+        "table" : {
+          "name" : "search_style_control",
+          "sourceType" : "Seed"
+        }
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "zUI7acdzip",
+          "slug" : "out0"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "iPp69EfgXk" : {
+      "id" : "iPp69EfgXk",
+      "component" : "Dataset",
+      "metadata" : {
+        "label" : "document_seed",
+        "x" : 20,
+        "y" : 1720,
+        "phase" : 0
+      },
+      "properties" : {
+        "table" : {
+          "name" : "document",
+          "sourceType" : "Seed"
+        }
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "6hSU8eLgDv",
+          "slug" : "out0"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "xcyA5E498E" : {
+      "id" : "xcyA5E498E",
+      "component" : "Dataset",
+      "metadata" : {
+        "label" : "image_to_video_seed",
+        "x" : 20,
+        "y" : 2920,
+        "phase" : 0
+      },
+      "properties" : {
+        "table" : {
+          "name" : "image_to_video",
+          "sourceType" : "Seed"
+        }
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "KZx5NQ00kg",
+          "slug" : "out0"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "text_lag_analysi##eOEpFh35" : {
+      "id" : "text_lag_analysi##eOEpFh35",
+      "component" : "Model",
+      "metadata" : {
+        "label" : "Hack__text_lag_analysis_order_002",
+        "phase" : 0
+      },
+      "properties" : {
+        "modelName" : "Hack__text_lag_analysis_order_002"
+      },
+      "visualMetaInfo" : {
+        "lastNodeProcessIds" : [ "text_lag_analysis_order_002_TiMCxURL" ],
+        "skipIfZeroRows" : false,
+        "visualProcessIds" : [ "text_lag_analysis_order_002_TiMCxURL", "text_lag_analysi##eOEpFh35", "text_lag_analysi##GGOfgtv5", "text_lag_analysi##HArv8KmB", "tla_lag_calc_fro##h803ciTl", "tla_open_daily_p##kg8LItvG", "tla_lag_calc_gro##ihH5n435", "tla_open_daily_f##BJJKNZ4m", "tla_lag_calc_fro##qBZ4DvKK", "tla_open_daily_f##nR7ytebR", "tla_prop_daily_p##rd3OfD7s", "text_sorted_sour##KsdH82g2", "webdev_sorted_caB0pRkq", "tla_prop_daily_f##Jb0jFW0Z", "tla_prop_daily_f##jwyzsTXu" ],
+        "type" : "ephemeral",
+        "isTemporaryTable" : true
+      },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "sziHDo1n",
+          "slug" : "in_0"
+        } ],
+        "outputs" : [ {
+          "id" : "TiMCxURL",
+          "slug" : "out"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "eiWRFxxaIn" : {
+      "id" : "eiWRFxxaIn",
+      "component" : "Dataset",
+      "metadata" : {
+        "label" : "vision_seed",
+        "x" : 20,
+        "y" : 3720,
+        "phase" : 0
+      },
+      "properties" : {
+        "table" : {
+          "name" : "vision",
+          "sourceType" : "Seed"
+        }
+      },
+      "ports" : {
+        "inputs" : [ ],
+        "outputs" : [ {
+          "id" : "AI0kmVOLQh",
+          "slug" : "out0"
+        } ],
+        "isCustomOutputSchema" : false
+      }
+    },
+    "vjhj6ctw0d" : {
+      "id" : "vjhj6ctw0d",
+      "component" : "Visualize",
+      "metadata" : {
+        "label" : "text_to_video_scores",
+        "x" : 1420,
+        "y" : 2120,
+        "phase" : 0
+      },
+      "properties" : { },
+      "ports" : {
+        "inputs" : [ {
+          "id" : "oUhlVzO6VY",
+          "slug" : "in0"
+        } ],
+        "outputs" : [ ],
+        "isCustomOutputSchema" : false
+      }
+    }
+  },
+  "connections" : [ {
+    "id" : "T17j2dy9TV_to_b4WcKtZp3V##TiglBR2Q",
+    "source" : "4d6VHPl0rf",
+    "sourcePort" : "T17j2dy9TV",
+    "target" : "image_edit_sorte##L5UWE6lB",
+    "targetPort" : "syj3KYDj"
+  }, {
+    "id" : "T17j2dy9TV_to_b4WcKtZp3V##bM1FBZeM",
+    "source" : "4d6VHPl0rf",
+    "sourcePort" : "T17j2dy9TV",
+    "target" : "image_edit_sorte##L5UWE6lB",
+    "targetPort" : "tOKUJeZO"
+  }, {
+    "id" : "9YVgNOE3Au_to_O9ZaSfPB8N",
+    "source" : "image_edit_sorte##L5UWE6lB",
+    "sourcePort" : "RWZ26R0Q",
+    "target" : "LcwMpdrZSC",
+    "targetPort" : "O9ZaSfPB8N"
+  }, {
+    "id" : "zUI7acdzip_to_bSMMW3gEar##jj0OX50p",
+    "source" : "AYttRwBzqT",
+    "sourcePort" : "zUI7acdzip",
+    "target" : "search_style_con##sBnBr6oo",
+    "targetPort" : "zzL9nQav"
+  }, {
+    "id" : "zUI7acdzip_to_bSMMW3gEar##Wl6bJtNn",
+    "source" : "AYttRwBzqT",
+    "sourcePort" : "zUI7acdzip",
+    "target" : "search_style_con##sBnBr6oo",
+    "targetPort" : "Asdzf4Kn"
+  }, {
+    "id" : "hWih63KHjB_to_4kQ8rrc0ab",
+    "source" : "search_style_con##sBnBr6oo",
+    "sourcePort" : "KdNUFq31",
+    "target" : "ifmPqi5q7N",
+    "targetPort" : "4kQ8rrc0ab"
+  }, {
+    "id" : "r8trRd7qWQ_to_com5uJJn0i##M25YEEdr",
+    "source" : "CT0TtsRL5A",
+    "sourcePort" : "r8trRd7qWQ",
+    "target" : "document_style_c##OhEQrhso",
+    "targetPort" : "AdNuuD3V"
+  }, {
+    "id" : "r8trRd7qWQ_to_com5uJJn0i##fhF8LXIg",
+    "source" : "CT0TtsRL5A",
+    "sourcePort" : "r8trRd7qWQ",
+    "target" : "document_style_c##OhEQrhso",
+    "targetPort" : "gYkyVhL8"
+  }, {
+    "id" : "c127A2GSyQ_to_V93A2PEhVm",
+    "source" : "document_style_c##OhEQrhso",
+    "sourcePort" : "KpVFEX9O",
+    "target" : "v1kwsNONET",
+    "targetPort" : "V93A2PEhVm"
+  }, {
+    "id" : "21tPeoXHon_to_Qr1zuYdQ6C##bHu9il7I",
+    "source" : "LmW2svabIz",
+    "sourcePort" : "21tPeoXHon",
+    "target" : "text_to_image_so##fKqtSFUE",
+    "targetPort" : "v543DlNN"
+  }, {
+    "id" : "21tPeoXHon_to_Qr1zuYdQ6C##awlB4CLe",
+    "source" : "LmW2svabIz",
+    "sourcePort" : "21tPeoXHon",
+    "target" : "text_to_image_so##fKqtSFUE",
+    "targetPort" : "xsgSlCoX"
+  }, {
+    "id" : "o5nKdrLjao_to_aOLTF3y6lp",
+    "source" : "text_to_image_so##fKqtSFUE",
+    "sourcePort" : "s2S0lgys",
+    "target" : "69XvP1FNsB",
+    "targetPort" : "aOLTF3y6lp"
+  }, {
+    "id" : "6hSU8eLgDv_to_94cdtZpRDT##tPZmhZ1s",
+    "source" : "iPp69EfgXk",
+    "sourcePort" : "6hSU8eLgDv",
+    "target" : "document_sorted##fymNNuYk",
+    "targetPort" : "MgpqiwkO"
+  }, {
+    "id" : "6hSU8eLgDv_to_94cdtZpRDT##xilgs8tY",
+    "source" : "iPp69EfgXk",
+    "sourcePort" : "6hSU8eLgDv",
+    "target" : "document_sorted##fymNNuYk",
+    "targetPort" : "xyU9XCFS"
+  }, {
+    "id" : "f92vv4IDWw_to_4hH5LTzWx9",
+    "source" : "document_sorted##fymNNuYk",
+    "sourcePort" : "ZAgqgN2d",
+    "target" : "1wwAUIguNf",
+    "targetPort" : "4hH5LTzWx9"
+  }, {
+    "id" : "AI0kmVOLQh_to_cNMWiZftCU##ode4iewV",
+    "source" : "eiWRFxxaIn",
+    "sourcePort" : "AI0kmVOLQh",
+    "target" : "vision_sorted##HzeAZGMI",
+    "targetPort" : "da21sADe"
+  }, {
+    "id" : "AI0kmVOLQh_to_cNMWiZftCU##YZJg85OS",
+    "source" : "eiWRFxxaIn",
+    "sourcePort" : "AI0kmVOLQh",
+    "target" : "vision_sorted##HzeAZGMI",
+    "targetPort" : "FNZPsvtX"
+  }, {
+    "id" : "RgVeu0lgUH_to_Kg8cxmfPfx",
+    "source" : "vision_sorted##HzeAZGMI",
+    "sourcePort" : "GgcWtvMQ",
+    "target" : "VKVKHo0hzn",
+    "targetPort" : "Kg8cxmfPfx"
+  }, {
+    "id" : "o8RK1qV8z2_to_C5fbikxYH5",
+    "source" : "jjAliqqeuC",
+    "sourcePort" : "nZrWtWVZ",
+    "target" : "aLWCgJ0vR9",
+    "targetPort" : "C5fbikxYH5"
+  }, {
+    "id" : "D8h51I8Of8_to_oWpaAbqkMv##mP17jZUK",
+    "source" : "g5aIVZ4uZi",
+    "sourcePort" : "D8h51I8Of8",
+    "target" : "search_sorted##m30s8YJm",
+    "targetPort" : "RqpQfHPf"
+  }, {
+    "id" : "D8h51I8Of8_to_oWpaAbqkMv##Cb0d76F3",
+    "source" : "g5aIVZ4uZi",
+    "sourcePort" : "D8h51I8Of8",
+    "target" : "search_sorted##m30s8YJm",
+    "targetPort" : "OwM0bz19"
+  }, {
+    "id" : "LID7Az34jz_to_ECbX33G8tJ",
+    "source" : "search_sorted##m30s8YJm",
+    "sourcePort" : "KVQnjhpQ",
+    "target" : "SXAS9CLBEg",
+    "targetPort" : "ECbX33G8tJ"
+  }, {
+    "id" : "KZx5NQ00kg_to_zCuhpfBNr3##NB1H52qt",
+    "source" : "xcyA5E498E",
+    "sourcePort" : "KZx5NQ00kg",
+    "target" : "image_to_video_s##geZOMUh2",
+    "targetPort" : "fziSRetC"
+  }, {
+    "id" : "KZx5NQ00kg_to_zCuhpfBNr3##MHgNhUmU",
+    "source" : "xcyA5E498E",
+    "sourcePort" : "KZx5NQ00kg",
+    "target" : "image_to_video_s##geZOMUh2",
+    "targetPort" : "jU6tSnyP"
+  }, {
+    "id" : "QoUN3sKlFw_to_oWs8f3NA19",
+    "source" : "image_to_video_s##geZOMUh2",
+    "sourcePort" : "KP26RjJ2",
+    "target" : "yg5wJI8AJX",
+    "targetPort" : "oWs8f3NA19"
+  }, {
+    "id" : "dlZXDXXX2B_to_FKajkIuT8w##gwZ2BDxP",
+    "source" : "kw3DvCDMfV",
+    "sourcePort" : "dlZXDXXX2B",
+    "target" : "vision_style_con##Ziehbmji",
+    "targetPort" : "LlgSdU7s"
+  }, {
+    "id" : "dlZXDXXX2B_to_FKajkIuT8w##pf8j5nig",
+    "source" : "kw3DvCDMfV",
+    "sourcePort" : "dlZXDXXX2B",
+    "target" : "vision_style_con##Ziehbmji",
+    "targetPort" : "zmxaLUgW"
+  }, {
+    "id" : "bHvfGocJaa_to_IoUHUq074U",
+    "source" : "vision_style_con##Ziehbmji",
+    "sourcePort" : "IWJeYhDM",
+    "target" : "kcPu4LppWN",
+    "targetPort" : "IoUHUq074U"
+  }, {
+    "id" : "Sj61kP7pxf_to_bbiEyvjaMV",
+    "source" : "text_lag_analysi##eOEpFh35",
+    "sourcePort" : "TiMCxURL",
+    "target" : "5vepkqTLDS",
+    "targetPort" : "bbiEyvjaMV"
+  }, {
+    "id" : "66DVMW8gyQ_to_k79jJH0kMl##AIYlPSp8",
+    "source" : "mxwWJVO1la",
+    "sourcePort" : "66DVMW8gyQ",
+    "target" : "webdev_sorted##WALtGMFy",
+    "targetPort" : "Gaij9GWq"
+  }, {
+    "id" : "66DVMW8gyQ_to_k79jJH0kMl##DqiBkfRj",
+    "source" : "mxwWJVO1la",
+    "sourcePort" : "66DVMW8gyQ",
+    "target" : "webdev_sorted##WALtGMFy",
+    "targetPort" : "I0AE99eW"
+  }, {
+    "id" : "wvV1xGfjbQ_to_VmpAgyxJE7",
+    "source" : "webdev_sorted##WALtGMFy",
+    "sourcePort" : "caB0pRkq",
+    "target" : "m4mZtp4r12",
+    "targetPort" : "VmpAgyxJE7"
+  }, {
+    "id" : "AjOCQYsTEkHrpi3HlZuGJ",
+    "source" : "webdev_sorted##WALtGMFy",
+    "sourcePort" : "caB0pRkq",
+    "target" : "text_lag_analysi##eOEpFh35",
+    "targetPort" : "sziHDo1n"
+  }, {
+    "id" : "NVMgrzFlYj_to_9AnCSuc85U##pegdugbw",
+    "source" : "zcG5EO1HUP",
+    "sourcePort" : "NVMgrzFlYj",
+    "target" : "text_to_video_so##mZSQqLMV",
+    "targetPort" : "udk6YsFC"
+  }, {
+    "id" : "NVMgrzFlYj_to_9AnCSuc85U##u5UYOzrN",
+    "source" : "zcG5EO1HUP",
+    "sourcePort" : "NVMgrzFlYj",
+    "target" : "text_to_video_so##mZSQqLMV",
+    "targetPort" : "jE5AqIJ7"
+  }, {
+    "id" : "4TmNWTKViB_to_oUhlVzO6VY",
+    "source" : "text_to_video_so##mZSQqLMV",
+    "sourcePort" : "C6fY3VVz",
+    "target" : "vjhj6ctw0d",
+    "targetPort" : "oUhlVzO6VY"
+  }, {
+    "id" : "IZHvaTSC94_to_lWNVdrepUE##IBbNCKhe",
+    "source" : "v5aAAyrAov",
+    "sourcePort" : "IZHvaTSC94",
+    "target" : "video_edit_sorte##CB78qCFi",
+    "targetPort" : "Pxv79MRE"
+  }, {
+    "id" : "IZHvaTSC94_to_lWNVdrepUE##OmI1lJbZ",
+    "source" : "v5aAAyrAov",
+    "sourcePort" : "IZHvaTSC94",
+    "target" : "video_edit_sorte##CB78qCFi",
+    "targetPort" : "JKL4LXWe"
+  }, {
+    "id" : "mvEBNIwaRR_to_tGgwON0q02",
+    "source" : "video_edit_sorte##CB78qCFi",
+    "sourcePort" : "pvRoHGo1",
+    "target" : "HIYTR7GoTg",
+    "targetPort" : "tGgwON0q02"
+  } ],
+  "component" : "Pipeline"
+}
